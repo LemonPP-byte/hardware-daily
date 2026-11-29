@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-11-29",
+    "items": [
+      {
+        "brief": "**Anker MagGo 2 Pro** 磁吸充电宝把主动散热塞进 10,000mAh 机身，支持 **25W MagSafe** 快充并带智能显示屏，黑五直降 22% 到 85.99 美元。Anker 自称市面上最快最凉的无线充电宝，直接对标图拉斯磁吸充电线的核心战场。",
+        "url": "https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday/",
+        "source": "9to5Mac",
+        "score": 5,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/DSC04231-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**Nimble SharePower** 把 10,000mAh 充电宝做成可拆分结构，黑五期间降至 59.96 美元（省 20 美元）创历史低价，四色同享折扣。分体式设计让「一块电池两人用」成为卖点，是充电形态创新里少见的可交付产品。",
+        "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Anker Prime 300W** 充电宝（26,250mAh）带充电底座，黑五降至 229.99 美元创历史新低，比上次折扣再低 30 美元。大容量+高功率+底座回充的组合，代表充电宝向「桌面电源站」演进的头部方向。",
+        "url": "https://www.androidauthority.com/anker-prime-power-bank-26250mah-deal-3740572/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/anker-prime-power-bank-ifa.jpg"
+      },
+      {
+        "brief": "**XREAL AURA** 评测称其为目前能买到最好的 Android XR 系统，前提是你真的需要 Android XR。作为 AI/AR 眼镜的实体终端，它把显示与交互做进可穿戴形态，是 AI 硬件里少数已可购买的产品。",
+        "url": "https://www.androidauthority.com/xreal-aura-review-3739471/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/14_XREAL_AURA_Wearing_Side_Profile-scaled.jpg"
+      },
+      {
+        "brief": "**comma.ai** 开放了一个可远程接入的直播，让用户在线操控机器人抛球，HN 热度 16 分、5 条评论。把具身智能/机器人做成可远程体验的实体交互终端，是 AI 硬件里少见的「可玩性」方向。",
+        "url": "https://balltoss.comma.ai/",
+        "source": "Hacker News",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/09/Screenshot-2026-09-23-at-7.58.47-AM.png?w=512"
+      },
+      {
+        "brief": "**Lepic Equip** 做了一款极小的 **MagSafe 支架**，让有线耳机不再拖着转接头晃荡。用磁吸把 3C 配件固定在手机背面，解决有线音频与充电口冲突的日常痛点，是配件形态微创新的典型样本。",
+        "url": "https://www.yankodesign.com/2026/11/28/wired-headphones-without-a-dangling-dongle-a-tiny-magsafe-mount/?utm_source=rss&utm_medium=rss&utm_campaign=wired-headphones-without-a-dangling-dongle-a-tiny-magsafe-mount",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/11/wired-headphones-without-a-dangling-dongle-a-tiny-magsafe-mount/dac-pocket-012.jpg"
+      },
+      {
+        "brief": "**Apeer2 ITX 机箱** 把整台 PC 塞进显示器支架原本占用的位置，让桌面空间不再被支架白白浪费。把机箱与支架合二为一的形态，对桌面 3C 配件的空间叙事有直接启发。",
+        "url": "https://www.yankodesign.com/2026/11/28/the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go/?utm_source=rss&utm_medium=rss&utm_campaign=the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/11/the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go/apeer-itx-pc-case-08.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/SwitchBot-K11-2.jpg?quality=82&#038;strip=all&#038;w=1600"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "items": [
-      {
-        "brief": "**小米开放式耳机**用五单元驱动+珠宝化外观，把TWS从工具做成配饰。开放式+多单元是今年增长最快的耳机形态，小米用设计感切入，直接对标华为FreeClip与Bose Ultra Open，对图拉斯音频配件线是形态参考。",
-        "url": "https://www.yankodesign.com/2026/10/29/these-xiaomi-open-earbuds-have-five-drivers-and-look-like-tech-jewelry/?utm_source=rss&utm_medium=rss&utm_campaign=these-xiaomi-open-earbuds-have-five-drivers-and-look-like-tech-jewelry",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.yankodesign.com/images/design_news/2026/10/auto-draft/xiaomi_openwear_stereo_pro_1.jpeg"
-      },
-      {
-        "brief": "**Sony ELF-MN1** 是放在桌面上的裸眼3D LCD，专为虚拟手办、动漫角色与数字内容设计，无需眼镜即可观看立体形象。索尼把显示技术下放到桌面级小众场景，是3C配件与内容生态结合的新形态，值得关注其定价与内容生态。",
-        "url": "https://www.yankodesign.com/2026/10/29/sony-puts-a-glass-free-3d-anime-display-on-your-desk-with-elf-mn1/?utm_source=rss&utm_medium=rss&utm_campaign=sony-puts-a-glass-free-3d-anime-display-on-your-desk-with-elf-mn1",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.yankodesign.com/images/design_news/2026/10/sony-puts-a-glass-free-3d-anime-display-on-your-desk-with-elf-mn1/Sony-ELF-MN1-3D-Display-8.jpg"
-      },
-      {
-        "brief": "**一加 Ace 7 / Ace 7 Pro** 在机身内塞入散热风扇并配 185Hz 屏幕，主打长时间游戏不降频。手机内置主动散热是今年性能机的关键差异化，对图拉斯散热器与手机壳品类构成「被内置替代」的潜在威胁，需重点跟踪。",
-        "url": "https://www.gsmarena.com/oneplus_ace_7_and_ace_7_pro_announced_in_china_with_cooling_fans_and_185hz_displays-news-75273.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/10/oneplus-ace-7-series-offic/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**Ultrahuman Ring Pro** 正式在美国线上线下同步开卖，官网用码后价格从 479 美元降至 431.10 美元，并已进入 Best Buy、Target、Walmart 渠道。智能戒指赛道在 Oura 诉讼压力下仍加速铺货，是AI可穿戴最接近大众消费的品类。",
-        "url": "https://www.gsmarena.com/the_ultrahuman_ring_pro_is_on_sale_across_the_us_online_and_in_stores-news-75260.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/10/ultrahuman-ring-pro-in-stores-in-the-us/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**Amazon 一次性刷新五款 Alexa 硬件**：Echo Show 16 智能屏、Echo Dot、带摄像头的 Echo Studio、Echo Time 智能钟与 Alexa Photo Frame，全部搭载可多轮追问的 Alexa+。智能家居入口硬件集体换代，是观察语音助手硬件形态演进的重要窗口。",
-        "url": "https://www.gsmarena.com/amazon_launches_the_echo_show_16_echo_time_alexa_photo_frame_and_new_echo_speakers-news-75267.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/10/amazon-new-echo-devices-with-alexa/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "一款**内置照明的皮革手提包**，拉开拉链后包内自带光源，方便在深色内衬里翻找钥匙和 AirPods。把「包内找东西」这个高频痛点用一颗灯解决，是3C配件思路外溢到时尚单品的典型案例，对便携照明与收纳类配件有启发。",
-        "url": "https://www.yankodesign.com/2026/10/29/this-leather-handbag-has-a-built-in-light-so-you-can-easily-find-your-keys-and-airpods/?utm_source=rss&utm_medium=rss&utm_campaign=this-leather-handbag-has-a-built-in-light-so-you-can-easily-find-your-keys-and-airpods",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/10/this-leather-handbag-has-its-own-built-in-light-so-you-can-easily-find-your-keys-and-airpods/Untitled.jpg"
-      },
-      {
-        "brief": "中国工具品牌 **Arrowmax 的电动螺丝刀**能自动识别螺丝类型与尺寸，省去「先找对批头再拧」的步骤，解决批头选错的反复试错。把识别能力做进手动工具，是3C配件与工具交界处的实用创新，对多功能配件产品定义有参考价值。",
-        "url": "https://www.core77.com/posts/145760/An-Electric-Screwdriver-That-Identifies-Which-Bit-You-Need",
-        "source": "Core77",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://s3files.core77.com/blog/images/1855339_81_145760_rHAj96yow.jpeg"
       }
     ]
   }

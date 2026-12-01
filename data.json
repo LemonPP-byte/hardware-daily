@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-02",
+    "items": [
+      {
+        "brief": "Nothing 公布 **Ear (note)** 配套 Essential app 细节：耳机上的 Super Mic 可在 **5 米/16 英尺**内清晰收音，配合 AI 转录与说话人识别，并通过 MCP 连接器接入外部服务。耳机+软件组合成 AI 助手，是 TWS 从音频配件转向 AI 交互终端的明确信号。",
+        "url": "https://www.gsmarena.com/nothing_details_the_essential_app_for_the_ear_note_ai_transcription_and_an_mcp_connector-news-75716.php",
+        "source": "GSMArena",
+        "score": 5,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nothing-essential-app-details/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "9to5Mac 称苹果新推出的 **HomeView** 上市不到一个月已接近一机难求，缺货程度被拿来和 iPhone Duo 相比。苹果在智能家居硬件上出现爆款苗头，对智能家居配件与生态周边是重要风向。",
+        "url": "https://9to5mac.com/2026/12/01/the-homeview-already-looks-like-a-huge-surprise-hit-for-apple/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/homeview-fernando-snoopy.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**Mercedes-Benz 与 Meta 达成战略合作**，目标是让 Meta 智能眼镜更好地与车机融合，初期聚焦戴镜驾驶者与搭载前排乘客屏、运行 MB.OS 的车型之间的音频交互。智能眼镜上车是穿戴硬件的新场景，值得关注其对车载配件形态的牵引。",
+        "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/merc.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**WHOOP MotionTrace** 为力量训练带来自动动作、次数与组数识别，用户不必再手动记录。可穿戴从「记录心率」走向「自动理解训练动作」，是智能穿戴细分能力升级的代表，对配件与算法生态有参考价值。",
+        "url": "https://www.androidauthority.com/whoop-motiontrace-automatic-strength-training-tracking-3741839/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/whoop-mg-fitbit-air-1-e1778774038450.jpg"
+      },
+      {
+        "brief": "**Insta360 Ace Pro 3** 运动相机在中国发布，延续 8K 传感器与 2.5 英寸翻转触屏，新增 **可换镜头、自动对焦与可变光圈**，兼顾视频与静态拍摄。运动相机向模块化、专业化升级，对便携影像配件生态有连带影响。",
+        "url": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/acepro1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "Journey 的 **LOC8 URBAN** 把追踪卡直接做进 MagSafe 钱包，省掉额外占位的追踪卡槽。磁吸配件从充电、支架延伸到「钱包+防丢」组合，是 MagSafe 生态里少见的形态创新，与图拉斯磁吸品类高度相关。",
+        "url": "https://www.yankodesign.com/2026/12/01/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/?utm_source=rss&utm_medium=rss&utm_campaign=journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker",
+        "source": "Yanko Design",
+        "score": 4,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/journey-loc8-urban-slim-wallet-05.jpg"
+      },
+      {
+        "brief": "**UGREEN Nexode Air 65W** 氮化镓充电器降价 **40%**，省 **16 美元**，主打口袋尺寸却能给笔记本、平板、手机补电。小体积高功率 GaN 仍是充电类最卷的战场，头部配件品牌的定价动作直接影响品类价格带。",
+        "url": "https://www.androidauthority.com/ugreen-nexode-air-65w-deal-3741772/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/07/UGREEN-Nexode-Air-65W-USB-C-Charger-Press-Image.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.engadget.com/img/gallery/is-it-actually-safe-to-charge-your-iphone-at-airport-usb-ports/l-intro-1791316236.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-02",
-    "items": [
-      {
-        "brief": "**CUKTECH 140W 桌面充电站**被 9to5Mac 称为「可能是苹果用户的终极充电器」，作者称测试过无数充电站后终于找到一款在功率、接口和无线充电速度上都不妥协的产品。对图拉斯桌面充电产品线是直接竞品参考。",
-        "url": "https://9to5mac.com/2026/11/01/this-140w-power-station-might-be-the-ultimate-charger-for-apple-users-video/",
-        "source": "9to5Mac",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/charger.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**Sennheiser Momentum True Wireless 5** 旗舰真无线耳机评测出炉，官方称在设计、佩戴、音质、降噪和麦克风上全面革新，且是森海**首款电池可用户自行更换**的真无线耳机。可换电池设计对 TWS 品类寿命叙事有启发。",
-        "url": "https://www.gsmarena.com/sennheiser_momentum_true_wireless_5_review-news-75302.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/10/sennheiser-momentum-true-wireless-5-review/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "The Verge 上手 **HomePod Mini 2**（售价 **149 美元**），作者列出三点喜欢和一点失望，指出最大改进尚未到位。苹果入门级智能音箱六年后的换代，是智能家居硬件生态走向的重要信号。",
-        "url": "https://www.theverge.com/tech/1024108/homepod-mini-2-hands-on-siri-smart-home-mac-speaker",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268839_HomePod_mini_2_JTuohy_0009.jpg?quality=90&#038;strip=all&#038;crop=0,6.1688463882248,80.59453125,89.629916092439"
-      },
-      {
-        "brief": "Engadget 讨论 **AI 眼镜能否替代处方眼镜**，指出可以配到带度数的 AI 眼镜，但入手前需权衡利弊。AI 眼镜正从极客玩具走向日常佩戴，处方化是打开大众市场的关键一步。",
-        "url": "https://www.engadget.com/2300320/ai-glasses-replace-prescription-should-they/",
-        "source": "Engadget",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.engadget.com/img/gallery/ai-glasses-can-replace-your-prescription-glasses-but-should-they/l-intro-1792784878.jpg"
-      },
-      {
-        "brief": "The Verge 报道开发者从 **HomeView 27.2** 代码中发现苹果或为智能家居中枢加入**安防摄像头功能**，含移动侦测、实时串流、录制与隐私设置，设置页明确写着可作 HomeKit 摄像头使用。苹果补齐家庭安防是生态级动向。",
-        "url": "https://www.theverge.com/tech/1024219/apples-homeview-could-add-security-camera-features",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/LR6B6101.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "9to5Mac 作者吐槽 iPhone Duo 支架选择匮乏：苹果官方 **129 美元**带支架保护套又贵又软还挡外屏，MagSafe 钱包支架太高，第三方壳少。折叠屏配件空白正是图拉斯支架/保护类产品的机会窗口。",
-        "url": "https://9to5mac.com/2026/11/01/heres-the-best-option-for-an-iphone-duo-kickstand/",
-        "source": "9to5Mac",
-        "score": 4,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/JPEG-image-3.jpeg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**INIU Outdoor Rugged 20000** 户外三防充电宝主打快充易用，容量足以支撑多日徒步、露营，可为手机、无人机、笔记本供电。三防+大容量+多设备的户外充电定位，是充电品类细分场景的典型样本。",
-        "url": "https://www.androidauthority.com/iniu-outdoor-rugged-20000-power-bank-3729047/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/iniu-outdoor-rugged-20000-featured.jpg"
       }
     ]
   }

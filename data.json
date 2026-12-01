@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-01",
+    "items": [
+      {
+        "brief": "宜家推出 **Kulturell 蓝牙音箱**，弯曲镀铬雕塑造型，可立可躺，20 瓦功率还带**可调光**功能，设计上刻意做成「值得被注视」的摆件。宜家持续用非常规形态切入便携音频，对同质化严重的蓝牙音箱品类是形态叙事范本。",
+        "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ikea2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "Wired 报道宜家 **Kulturell 音箱定价 71 美元**，20 瓦、可翻转可调光，官方定位是「设计来被盯着看」。低价+强造型的组合，是成熟品牌用设计差异化打便携音频的典型案例。",
+        "url": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+        "source": "Wired",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://media.wired.com/photos/6b0e7ffdfbde81b736b2e52c/191:100/w_1280,c_limit/KULTURELL_03.jpg"
+      },
+      {
+        "brief": "苹果在 **iOS 27.3 beta 3 / audioOS 27.3 beta 3** 中为 **HomePod mini 2** 正式启用 Siri AI，距设备上市仅一个多月。智能音箱的 AI 能力补齐，会直接影响智能家居硬件的交互竞争格局。",
+        "url": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-lineup-fi.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**XIR-O AI 现场录音器**被形容为「如果 Teenage Engineering 做 Dictaphone」，把 1880 年代机械速记员的定位用 AI 重新演绎。复古工业设计+AI 录音的实体载体，是 AI 硬件里少见的形态叙事方向。",
+        "url": "https://www.yankodesign.com/2026/11/30/if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder/?utm_source=rss&utm_medium=rss&utm_campaign=if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/xiro_ai_field_recorder_1.jpeg"
+      },
+      {
+        "brief": "**Oku** 把项链反戴在颈后，做成**姿态追踪器**，解决视频会议中不知不觉塌腰的问题。可穿戴形态从手腕/手指转向颈部，是智能穿戴细分场景的新切口。",
+        "url": "https://www.yankodesign.com/2026/12/01/oku-turns-a-backward-necklace-into-a-posture-tracker/?utm_source=rss&utm_medium=rss&utm_campaign=oku-turns-a-backward-necklace-into-a-posture-tracker",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/11/oku-turns-a-backward-necklace-into-a-posture-tracker/okusense-oku-posture-wearable-device-08.jpg"
+      },
+      {
+        "brief": "**GlowHint 折叠键盘**在键盘上给剪辑时间线单独配一块屏，解决小桌面上读卡器、预览、时间线互相抢位置的痛点。把「屏幕」塞进 3C 配件的思路，对扩展坞/支架类产品有直接借鉴价值。",
+        "url": "https://www.yankodesign.com/2026/11/30/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/?utm_source=rss&utm_medium=rss&utm_campaign=glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/11/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/GlowHint.jpg"
+      },
+      {
+        "brief": "Yanko 盘点 **5 款 2026 年回归的 90 年代科技小物**，其中三星显示把卡带造型做成双 OLED 屏，卡带卷轴位置正好是屏幕。复古形态+现代器件的组合，是配件类产品激发情绪购买欲的成熟套路。",
+        "url": "https://www.yankodesign.com/2026/11/30/5-best-90s-tech-gadgets-making-a-comeback-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-90s-tech-gadgets-making-a-comeback-in-2026",
+        "source": "Yanko Design",
+        "score": 2,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/11/90s-tech-gadgets-making-a-comeback-in-2026/5_best_90s_gadgets_yanko_design_hero.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/iniu-outdoor-rugged-20000-featured.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "items": [
-      {
-        "brief": "**Anker MagGo Power Bank 2 Pro** 评测出炉，被评为「出色但对 Android 不友好」——磁吸无线充电体验在 iPhone 上最佳，安卓端受限。作为充电头部品牌的新一代 MagSafe 磁吸充电宝，直接对标图拉斯磁吸充电产品线，值得研究其磁吸结构与功率策略。",
-        "url": "https://www.androidauthority.com/anker-maggo-power-bank-2-pro-review-3725445/",
-        "source": "Android Authority",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/IMG_0422-scaled.jpeg"
-      },
-      {
-        "brief": "Apple 发布首款**触屏 MacBook Pro**，搭载 PROLED XDR 屏幕，官方称其为「世界最好的笔记本显示屏」。这是苹果五年来最大一次 MacBook 形态变革，触控交互进入笔记本将带动支架、保护膜、扩展坞等 3C 配件需求重构。",
-        "url": "https://www.dezeen.com/2026/10/30/macbook-pro-touchscreen-apple/",
-        "source": "Dezeen",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://static-2026.dezeen.com/uploads/2026/10/Apple-MacBook-Pro-with-PROLED-XDR-Display-Touch-261028.mp4"
-      },
-      {
-        "brief": "**Samsung Galaxy Fit4** 关键规格泄露，外观尺寸与前代 Fit3 接近，主打轻量手环形态。三星在智能穿戴入门价位段的迭代，是观察手环品类设计与功能演进的重要信号，与图拉斯智能硬件方向相关。",
-        "url": "https://www.gsmarena.com/samsung_galaxy_fit4_leaks_key_features_revealed_-news-75289.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/10/samsung-galaxy-fit-4-leaks-key-features/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "The Verge 作者用 **Waveshare ESP32 + Claude** 自建了一台 **AI Tamagotchi**，成本仅 50 美元，对标 Meta 的 Muse Charm。这类低成本 DIY AI 陪伴硬件正在社区扩散，展示了 AI 玩具形态的极低门槛与高可玩性，是 AI 硬件选品的重要参考。",
-        "url": "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/verge-sean-hollister-muse-gadget-331A2564-01-3.jpg?quality=90&#038;strip=all&#038;crop=4,0,96,94.899920311255"
-      },
-      {
-        "brief": "TechCrunch 汇总当前最热 **AI 可穿戴与 AI 硬件**，覆盖 Muse Charm、Bee、Friend、Plaud 等产品。这份清单是把握 AI 硬件赛道当前主流形态与消费者关注点的快速索引，适合作为选品方向扫描。",
-        "url": "https://techcrunch.com/2026/10/25/the-hottest-ai-wearables-and-gadgets-you-should-know-about/",
-        "source": "TechCrunch",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://techcrunch.com/wp-content/uploads/2016/09/robocash.jpg?resize=1200,849"
-      },
-      {
-        "brief": "**Jojo 耳机概念**用溜溜球式结构替代传统滑轨来调节头梁长度，把「线缆与调节」这个被忽视的部件重新设计。这种结构创新对耳机配件与头戴形态有启发，属于 3C 配件交界处的设计亮点。",
-        "url": "https://www.yankodesign.com/2026/10/31/jojos-headphone-concept-adjusts-like-a-yo-yo-without-sliders/?utm_source=rss&utm_medium=rss&utm_campaign=jojos-headphone-concept-adjusts-like-a-yo-yo-without-sliders",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/10/jojos-headphone-concept-adjusts-like-a-yo-yo-without-sliders/jojo-0.jpg"
-      },
-      {
-        "brief": "ENSCI 学生 Antonin Odin 设计的 **ZO 个人服务器**，12TB 容量，随存储变满机身鳍片会一片片滑出，用物理形变直观显示剩余空间。把「数据可视化」做成实体硬件交互，是 3C 硬件形态创新的有趣样本。",
-        "url": "https://www.core77.com/posts/145770/Industrial-Design-Student-Work-A-Hard-Drive-that-Visually-Indicates-How-Full-It-Is",
-        "source": "Core77",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://s3files.core77.com/blog/images/1855472_81_145770_xD2kMHu8M.jpg"
       }
     ]
   }

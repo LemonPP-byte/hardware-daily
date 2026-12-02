@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-03",
+    "items": [
+      {
+        "brief": "**UGREEN Nexode 200W 充电宝**（25,000mAh）亚马逊降价 35%、省 45 美元，单口 140W、总输出 200W，可同时给两台笔记本供电。大功率多口充电宝正从「应急」走向「桌面替代」，是图拉斯高功率产品线最直接的竞品动向。",
+        "url": "https://www.androidauthority.com/ugreen-nexode-200w-power-bank-deal-3742261/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/UGREEN-Nexode-Power-Bank-20000mAh-130W-next-to-devices.jpg"
+      },
+      {
+        "brief": "**Mercedes-Benz 与 Meta 智能眼镜**打通车内私有音频通道，通话与车机导航可直接灌进眼镜。智能眼镜从「随身设备」变成「车内音频终端」，是穿戴与车载生态融合的关键信号，对配件形态有连带影响。",
+        "url": "https://www.androidauthority.com/meta-smart-glasses-mercedes-benz-integration-3742226/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": true,
+        "tier": "成熟品牌",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2024/06/Screenshot-2024-06-24-at-10.11.57 AM-1.jpg"
+      },
+      {
+        "brief": "9to5Mac 实测 **HomePod mini 2 的 Siri AI** 与经典 Siri 对比，称「完全不在一个量级」，支持追问、个人上下文与广域知识。智能音箱靠 AI 助手换代重获购买理由，是智能家居硬件价值重估的样本。",
+        "url": "https://9to5mac.com/2026/12/02/siri-ai-vs-classic-siri-homepod-mini-2-review-example-follow-up-questions-personal-context-broad-world-knowledge-ios-27-3-beta-3/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HomePod-mini-2-Siri-AI-review.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "一款 **13 美元的牙齿可穿戴**，贴在牙齿上即可「不出声」与 AI 对话，绕开麦克风拾音。把 AI 输入载体从耳机、胸针推进到口腔，是 AI 可穿戴形态探索里最激进的一档，成本极低值得关注。",
+        "url": "https://www.yankodesign.com/2026/12/01/this-tiny-13-tooth-wearable-lets-you-talk-to-ai-without-making-a-sound/?utm_source=rss&utm_medium=rss&utm_campaign=this-tiny-13-tooth-wearable-lets-you-talk-to-ai-without-making-a-sound",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-tiny-13-tooth-wearable-lets-you-talk-to-ai-without-making-a-sound/invisispeech_1.jpg"
+      },
+      {
+        "brief": "**Margin 写作设备概念**刻意让 AI「等着被叫」，而不是自动补全句子，把 AI 交互从抢话改成按需调用。这种「克制型 AI 硬件」思路对做 AI 配件的团队有直接参考价值，但目前仍是概念阶段。",
+        "url": "https://www.yankodesign.com/2026/12/02/margin-is-a-writing-device-concept-that-makes-ai-wait-to-be-asked/?utm_source=rss&utm_medium=rss&utm_campaign=margin-is-a-writing-device-concept-that-makes-ai-wait-to-be-asked",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/margin-is-a-writing-device-concept-that-makes-ai-wait-to-be-asked/margin-writing-device-concept-04.jpg"
+      },
+      {
+        "brief": "**JETBeam 7 合 1 EDC 手电**做到 5,500 流明，还能反向给手机充电，把照明与应急充电塞进同一支随身装备。多功能 EDC 与充电能力合流，是充电类配件切入户外/应急场景的一条新路径。",
+        "url": "https://www.yankodesign.com/2026/12/01/jetbeams-7-in-1-edc-flashlight-hits-5500-lumens-and-charges-your-phone/?utm_source=rss&utm_medium=rss&utm_campaign=jetbeams-7-in-1-edc-flashlight-hits-5500-lumens-and-charges-your-phone",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/11/jetbeams-7-in-1-edc-flashlight-hits-5500-lumens-and-charges-your-phone/flashlight.jpg"
+      },
+      {
+        "brief": "**Baseus BC2s 耳夹式耳机**亚马逊降价 37%、省 22 美元，单耳 4.8g、支持 LDAC、续航最长 40 小时。开放式耳夹形态在低价段持续放量，是便携音频配件竞争加剧的直接证据。",
+        "url": "https://www.androidauthority.com/baseus-bc2s-deal-3742233/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Baseus-BC2s-Clip-On-Earbuds-Featured.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/razers-evangelion-eva-01-collection-turns-a-gaming-setup-into-an-anime-inspired-battle-station/Razer-x-Evangelion-EVA-01-Collection-2.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "items": [
-      {
-        "brief": "**Jackery Explorer 100D** 把户外电源压缩成 96Wh 的方块机身，却提供 **140W USB-C** 输出，外形像复古收音机。户外电源小型化+高功率 USB-C 直充是充电品类的新方向，与图拉斯充电产品线高度相关。",
-        "url": "https://www.yankodesign.com/2026/11/02/jackery-shrank-its-power-station-into-a-96wh-cube-with-140w-usb-c/?utm_source=rss&utm_medium=rss&utm_campaign=jackery-shrank-its-power-station-into-a-96wh-cube-with-140w-usb-c",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/657334/jackery_e100d_1.jpg"
-      },
-      {
-        "brief": "三星 **Galaxy S27+** 通过多项认证，确认支持 **45W 充电**（15V/3A），覆盖全球、韩国等多个版本。三星旗舰充电功率的走向直接影响第三方充电配件的规格规划。",
-        "url": "https://www.gsmarena.com/samsung_galaxy_s27_certification_reveals_its_charging_prowess-news-75310.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-s27-plus-new-certification/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**Burga** 手机配件促销，订单满 50 美元立减 25 美元，覆盖手机壳、磁吸环、Apple Watch 表带与充电宝。手机壳+磁吸配件组合打法值得关注，是 3C 配件品牌的典型促销策略。",
-        "url": "https://www.wired.com/story/burga-sale-november-2026/",
-        "source": "Wired",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://media.wired.com/photos/6ae8f6cf1d7504f7ba2ae9cb/191:100/w_1280,c_limit/Burga%20Phone%20Case%20Sale%20112026%20top%20art%20SOURCE%20Shop.jpg"
-      },
-      {
-        "brief": "**Voxel** 家用机器人主打「不像人」的造型，用芥末黄机身和弯曲腿部完成整理家务的任务。家用具身智能硬件正从人形转向更亲和的功能形态，是 AI 硬件值得观察的方向。",
-        "url": "https://www.yankodesign.com/2026/11/02/voxel-the-robot-wants-to-tidy-your-home-without-looking-human/?utm_source=rss&utm_medium=rss&utm_campaign=voxel-the-robot-wants-to-tidy-your-home-without-looking-human",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/voxel-the-robot-wants-to-tidy-your-home-without-looking-human/voxel-01.jpg"
-      },
-      {
-        "brief": "**Hero Keyboard** 把一台 Windows 11 电脑塞进键盘，并借用平板作为屏幕，省去同时携带平板和笔记本的两块屏。这种「键盘即主机」的形态对 3C 配件与桌面硬件边界是值得关注的新思路。",
-        "url": "https://www.yankodesign.com/2026/11/02/hero-keyboard-packs-a-windows-11-pc-and-borrows-your-tablets-screen/?utm_source=rss&utm_medium=rss&utm_campaign=hero-keyboard-packs-a-windows-11-pc-and-borrows-your-tablets-screen",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/hero-keyboard-packs-a-windows-11-pc-and-borrows-your-tablets-screen/hero-keyboard-08.jpg"
-      },
-      {
-        "brief": "**NoxTi** 钛合金 EDC 手电筒主打数十年不用充电的自发光，用氚气管替代电池，把「永不断电」做成随身照明卖点。EDC 照明与充电替代方案是配件品类里的小众但高粘性方向。",
-        "url": "https://www.yankodesign.com/2026/11/02/hal-jordan-has-to-recharge-his-ring-but-the-noxti-titanium-edc-lantern-glows-for-decades/?utm_source=rss&utm_medium=rss&utm_campaign=hal-jordan-has-to-recharge-his-ring-but-the-noxti-titanium-edc-lantern-glows-for-decades",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/10/hal-jordan-has-to-recharge-his-ring-but-the-noxti-titanium-edc-lantern-glows-for-decades/NoxTi-TRI-Ti-Tritium-Keychain-New-Glow-Outshine-the-Night-hero.jpg"
-      },
-      {
-        "brief": "Engadget 讨论 **机场 USB 口充电是否安全**，指出随机 USB 充电口存在风险但概率极小，并给出防护方法。这类消费者充电安全话题直接关联充电类产品的信任卖点与营销切入点。",
-        "url": "https://www.engadget.com/2279347/is-it-safe-to-charge-phone-with-airport-usb-port/",
-        "source": "Engadget",
-        "score": 2,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.engadget.com/img/gallery/is-it-actually-safe-to-charge-your-iphone-at-airport-usb-ports/l-intro-1791316236.jpg"
       }
     ]
   }

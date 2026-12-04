@@ -3,67 +3,67 @@
     "date": "2026-12-04",
     "items": [
       {
-        "brief": "**Plaud One** 被 Engadget 评测为「终于说得通的 AI 可穿戴」，把 AI 录音/笔记做成耳机形态而非胸针或吊坠，是 AI 硬件里少见的「形态与场景真正对上」的产品。对图拉斯判断 AI 配件该长什么样有直接参考价值。",
-        "url": "https://www.engadget.com/2331559/plaud-one-review/",
-        "source": "Engadget",
+        "brief": "**PICO Space Pro** 把 XR 头显的主处理器从头上挪走，减轻佩戴负担，让虚拟大屏不再占用桌面空间。把算力外置是 XR 头显减重的一条新路径，对智能穿戴与便携显示配件的形态设计有参考价值。",
+        "url": "https://www.yankodesign.com/2026/12/04/pico-space-pro-xr-headset-keeps-its-main-processor-off-your-head/?utm_source=rss&utm_medium=rss&utm_campaign=pico-space-pro-xr-headset-keeps-its-main-processor-off-your-head",
+        "source": "Yanko Design",
         "score": 4,
         "recurring": false,
         "tier": "每日头条",
-        "image": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/l-intro-1796073368.jpg"
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/pico-space-pro-xr-headset-keeps-its-main-processor-off-your-head/pico-space-pro-mr-headset-06.jpg"
       },
       {
-        "brief": "Meta 称 **Muse** AI 智能体可能扩展到手表、家居设备乃至类手机设备，CTO 明确不排除更大屏幕形态。Muse Charm 已给 AI 智能体配了小屏，这是头部玩家把 AI 硬件从单点做成设备矩阵的信号，直接影响配件生态走向。",
-        "url": "https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/",
-        "source": "Android Authority",
+        "brief": "Nothing 旗下 **CMF Speaker S 与 Speaker M** 便携蓝牙音箱获 Wired 评测，主打配色与可定制外观，在一片同质化的便携音箱里做出辨识度。对 3C 配件品牌如何在成熟品类里靠设计差异化突围有直接借鉴意义。",
+        "url": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
+        "source": "Wired",
         "score": 4,
         "recurring": false,
         "tier": "成熟品牌",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2023/09/Meta-logo-on-smartphone-stock-photo-11.jpg"
+        "image": "https://media.wired.com/photos/6b11a7efa0e3fb143548f1fd/191:100/w_1280,c_limit/Review--CMF-Speaker-S-and-Speaker-M.jpg"
       },
       {
-        "brief": "Engadget 评测 **Snap Specs** 独立 AR 眼镜：形态新颖，但售价超过 **2,000 美元**，手部追踪失败频发、bug 多。作为智能眼镜品类的真实体验样本，说明高端 AR 眼镜距离好用还有距离，对配件与佩戴场景判断有参考意义。",
-        "url": "https://www.engadget.com/2334218/snap-specs-review/",
-        "source": "Engadget",
+        "brief": "Justin Bieber 推出 **25 美元 USB-C 有线耳机**，在蓝牙主导的市场里反向押注有线形态。名人 IP 切入低价 3C 配件，是观察「情绪价值 + 低价硬件」组合能否带动购买欲的一个样本。",
+        "url": "https://www.androidauthority.com/justin-bieber-wired-earbuds-3742961/",
+        "source": "Android Authority",
         "score": 3,
         "recurring": false,
         "tier": "成熟品牌",
-        "image": "https://www.engadget.com/img/gallery/snap-specs-review-standalone-ar-glasses-are-neat-all-the-bugs-are-not/l-intro-1796245294.jpg"
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Justin-Biebers-Skylrk-Audio-earbuds.jpg"
       },
       {
-        "brief": "**Noise ALT Watch 1** 让用户在不遮挡表盘的情况下滑动操作，把智能手表的交互从「手指盖住屏幕」这个老痛点里解放出来。属于智能穿戴里少见的交互层创新，对做穿戴配件的团队有启发。",
-        "url": "https://www.yankodesign.com/2026/12/03/noise-alt-watch-1-lets-you-scroll-without-covering-the-screen/?utm_source=rss&utm_medium=rss&utm_campaign=noise-alt-watch-1-lets-you-scroll-without-covering-the-screen",
-        "source": "Yanko Design",
+        "brief": "Google **Fitbit Air** 据报销量超过 WHOOP，成为最畅销的无屏手环。无屏形态正在成为可穿戴的新增长点，这一趋势会直接影响智能穿戴配件的设计方向与生态合作机会。",
+        "url": "https://www.androidauthority.com/google-fitbit-air-outsold-whoop-report-3742880/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/07/fitbit-air-vs-whoop.jpg"
+      },
+      {
+        "brief": "Omdia 数据显示 Q3 全球可穿戴出货 **5,620 万台、同比增长 2.9%**，并指出**无屏手环成为下一个大趋势**。这是判断智能穿戴品类走向的关键数据点，对配件与充电生态规划有参考价值。",
+        "url": "https://www.gsmarena.com/omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756.php",
+        "source": "GSMArena",
         "score": 3,
         "recurring": false,
         "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/12/noise-alt-watch-1-lets-you-scroll-without-covering-the-screen/noise-alt-watch-1-04.jpg"
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/omdia-wearables-shipments-q3-2026/-184x111/gsmarena_000.jpg"
       },
       {
-        "brief": "**TECNO** 手机相机概念把 3 颗镜头装在围绕 200MP 传感器的**旋转炮塔**上，用机械结构替代多摄堆叠。这种「机械变焦」思路若落地，会改变手机影像模组厚度与手机壳开孔设计，与 3C 配件强相关。",
-        "url": "https://www.yankodesign.com/2026/12/02/tecnos-bizarre-phone-camera-concept-puts-3-lenses-on-a-rotating-turret-around-a-200mp-sensor/?utm_source=rss&utm_medium=rss&utm_campaign=tecnos-bizarre-phone-camera-concept-puts-3-lenses-on-a-rotating-turret-around-a-200mp-sensor",
-        "source": "Yanko Design",
+        "brief": "SharkNinja 推出 **Shark Jet 双把手吹风机**，用独特造型让用户从任意角度握持。把成熟小家电靠人机工学重构做出新意，是消费硬件「形态创新激发购买欲」的典型案例。",
+        "url": "https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/",
+        "source": "Dezeen",
         "score": 3,
         "recurring": false,
         "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/12/tecnos-bizarre-phone-camera-concept-puts-3-lenses-on-a-rotating-turret-around-a-200mp-sensor/tecno_future_lens_camera_concepts_1.jpeg"
+        "image": "https://static-2026.dezeen.com/uploads/2026/12/sq-sharkninja-shark-jet-dryer_dezeen_2364_col_0-1024x1024.jpg"
       },
       {
-        "brief": "一款 **84 键 MIDI 钢琴**折叠后只有 **6 英寸**大小，可塞进背包。把「便携乐器」从卷起来的硅胶键盘升级成真正能弹的折叠结构，是便携硬件形态创新的好样本，思路可迁移到便携配件。",
-        "url": "https://www.yankodesign.com/2026/12/02/this-84-key-midi-piano-folds-down-to-a-6-inch-block-you-can-carry-in-your-backpack/?utm_source=rss&utm_medium=rss&utm_campaign=this-84-key-midi-piano-folds-down-to-a-6-inch-block-you-can-carry-in-your-backpack",
-        "source": "Yanko Design",
+        "brief": "itel 推出 **Nano Pro 卡片大小功能机**，金属边框、Type-C 充电、带背光振动键盘，仅支持单卡 2G。把手机做成卡片尺寸的极端便携形态，对配件与随身硬件的尺寸思路有启发。",
+        "url": "https://www.gsmarena.com/itel_nano_pro_features_price_sale_date-news-75775.php",
+        "source": "GSMArena",
         "score": 3,
         "recurring": false,
         "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/12/662942/pliavo_foldable_piano_1.jpeg"
-      },
-      {
-        "brief": "**Intrepid 4×5 Pro** 大画幅相机用**手风琴式结构**让镜头平移而非整机倾斜，在拍摄前就校正建筑透视，而不是靠手机后期拉直。机械结构解决真实痛点的思路，对做支架/云台类配件的团队有借鉴价值。",
-        "url": "https://www.yankodesign.com/2026/12/03/intrepids-accordion-like-camera-lets-you-shift-the-lens-instead-of-tilting-the-camera/?utm_source=rss&utm_medium=rss&utm_campaign=intrepids-accordion-like-camera-lets-you-shift-the-lens-instead-of-tilting-the-camera",
-        "source": "Yanko Design",
-        "score": 2,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/12/intrepids-accordion-like-camera-lets-you-shift-the-lens-instead-of-tilting-the-camera/intrepid_4x5_pro_camera_1.jpg"
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/itel-nano-pro-official/-184x111/gsmarena_001.jpg"
       }
     ]
   },

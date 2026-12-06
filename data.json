@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-06",
+    "items": [
+      {
+        "brief": "**Xiaomi Clip** 耳夹式耳机上手，定价 **€150**，提供石墨黑、沙金、珍珠白、霜紫四色，仅支持 USB-C 充电、无无线充电。耳夹形态正成为开放式耳机新战场，小米以高端定位切入值得图拉斯关注。",
+        "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-clips-hands-on/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "**Dyson** 的 AI 牙刷 CameraJet 在停售三个月后回归，Wired 披露失败原因是一个成本仅几美分的零件，却可能让公司损失数百万。头部品牌在 AI 硬件上翻车的一手复盘，对做智能硬件的团队很有参考价值。",
+        "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+        "source": "Wired",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/191:100/w_1280,c_limit/Pump%20and%20tubes.png"
+      },
+      {
+        "brief": "9to5Mac 盘点 **苹果 2027 年初即将发布的新品**，在 iPhone Duo、HomeView、MacBook Neo 等 2026 大年后仍有后续管线。头部生态的发布节奏直接影响配件与充电品类的备货窗口。",
+        "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-iphone-duo-introduction.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**Pebble Index 01** 戒指把 AI 代理戴到指尖，售价 **75 美元**，可做笔记与提醒，即使不用 AI 也能当普通记录工具。戒指形态的 AI 可穿戴是今年最值得盯的新载体。",
+        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+        "source": "TechCrunch",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
+      },
+      {
+        "brief": "Yanko 盘点 **5 款免代码可重编程的 AI 桌面小硬件**，把桌面计时器这类小物升级成能对话、可自定义的桌面终端。桌面 AI 小配件是低门槛、高情绪价值的硬件新方向。",
+        "url": "https://www.yankodesign.com/2026/12/05/5-ai-desk-gadgets-you-can-reprogram-without-code/?utm_source=rss&utm_medium=rss&utm_campaign=5-ai-desk-gadgets-you-can-reprogram-without-code",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/5-ai-desk-gadgets-you-can-reprogram-without-code/promptable-01.jpg"
+      },
+      {
+        "brief": "**AULUMU 芳纶纤维壳** 被 Android Authority 称为测过最酷的 Galaxy Z Fold 8 手机壳，用简单热力学原理帮折叠机降温。把散热做成手机壳卖点是配件品类里可复用的思路。",
+        "url": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Z-Fold-8-Aulumu-Case-2.jpg"
+      },
+      {
+        "brief": "**XGIMI Elfin Flip 4K** 投影仪评测：在紧凑机身里做出令人印象深刻的画质，且比多数 4K 三激光投影更便宜，适合刚入门激光投影的用户。便携投影是 3C 硬件里与充电、支架强关联的品类。",
+        "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+        "source": "TechCrunch",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "items": [
-      {
-        "brief": "**Aina 智能戒指**把屏幕、摇杆和麦克风塞进戒指，可语音操控 AI agent、接电话、在 Mac 上听写笔记。把 AI 交互从手机迁移到手指，是 AI 可穿戴里少见的「带屏+实体操控」新形态，值得关注其交互定义。",
-        "url": "https://techcrunch.com/2026/11/05/ainas-smart-ring-has-a-screen-a-joystick-and-a-mic-so-you-can-talk-to-ai-agents/",
-        "source": "TechCrunch",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/11/Aina-Ring-Hands.jpeg?resize=1200,805"
-      },
-      {
-        "brief": "**三星 Android XR 眼镜**预售时间由 Warby Parker 财报意外曝光，此前报道称 12 月中旬开售。三星+谷歌+眼镜品牌三方联手，是 AI 眼镜赛道格局变化的关键信号，直接影响配件与生态机会。",
-        "url": "https://www.gsmarena.com/heres_when_samsungs_android_xr_glasses_finally_go_up_for_preorder-news-75374.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-android-xr-glasses-pre-order-start-day/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**索尼 MDR-3R** 复刻 1979 年初代 Walkman 配塞 MDR-3，保留轻量开放式结构与复古外观，改用 **USB-C** 接口。用复古情怀+现代接口做差异化，是配件类「情绪价值驱动购买」的典型样本。",
-        "url": "https://www.gsmarena.com/sony_brings_back_the_original_walkman_headphones_with_usbc-news-75372.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/sony-mdr-3r-official/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**Aina 智能戒指**主打「不用掏手机就能控制 AI agent」，一键触发自主智能体的动作。Wired 独家报道，把可穿戴定位为 AI agent 的遥控器，是 AI 硬件交互入口的新思路。",
-        "url": "https://www.wired.com/story/aina-smart-ring/",
-        "source": "Wired",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://media.wired.com/photos/6aea53001ffd9173e25bd6c5/191:100/w_1280,c_limit/Aina%20Ring%20colors%20standing.jpeg"
-      },
-      {
-        "brief": "**MIXO AI 陪伴设备**概念把屏幕做成可拆卸的「脸」，从桌面延伸到随身场景。针对 AI 陪伴硬件「离不开桌面」的痛点提出模块化解法，虽为概念但形态思路对智能硬件规划有参考价值。",
-        "url": "https://www.yankodesign.com/2026/11/05/mixo-ai-companion-concept-gives-an-ai-a-detachable-face/?utm_source=rss&utm_medium=rss&utm_campaign=mixo-ai-companion-concept-gives-an-ai-a-detachable-face",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/mixo-ai-companion-concept-gives-an-ai-a-detachable-face/oppo-mixo-ai-companion-concept-01.jpg"
-      },
-      {
-        "brief": "**Moto Watch 2 Fit** 首次引入 Polar 算法提供健身洞察，**Moto Buds 2 Ultra** 联合 Bose 调音成为其最强 TWS。传统手机厂借第三方专业品牌背书做穿戴，是配件生态联名化的可借鉴路径。",
-        "url": "https://www.gsmarena.com/moto_watch_2_fit_and_moto_buds_2_ultra_launch_with_polar_and_bose_on_board-news-75366.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/moto-watch-2-fit-moto-buds-2-ultra-official/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**Camp Snap** 推出无屏幕儿童摄像机，不联网录制，还带一个「TikTok 设置」。用反智能、去屏幕的形态切入儿童影像，与 DA1 相机同属「反数字」实体化趋势，对配件类产品定义有启发。",
-        "url": "https://www.yankodesign.com/2026/11/05/camp-snaps-screen-free-camcorder-for-kids-records-without-wi-fi-and-has-a-tiktok-setting/?utm_source=rss&utm_medium=rss&utm_campaign=camp-snaps-screen-free-camcorder-for-kids-records-without-wi-fi-and-has-a-tiktok-setting",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/657937/campsnap_cs8_mini_1.jpg"
       }
     ]
   }

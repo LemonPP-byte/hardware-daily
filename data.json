@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-07",
+    "items": [
+      {
+        "brief": "彭博社 Gurman 爆料 **Apple 正在研发菌丝体（蘑菇纤维）仿皮材料**，用于替代现有 TechWoven 材质的 iPhone 保护壳与配件，目标是做出可直接替代真皮的质感而非尼龙纹理。手机壳材质路线若转向，将直接牵动配件供应链与图拉斯壳类产品选材。",
+        "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-TechWoven-iPhone-18-Pro.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**AirPods Pro 3 回到 149 美元历史低价（直降 100 美元）**，AirPods 5 进一步跌至 89 美元，9to5Mac 提示可能随时售罄。苹果音频配件价格持续下探，正在压缩第三方 TWS 与充电配件的搭售空间，是判断配件定价带的直接信号。",
+        "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/airpods-5-vs-airpods-pro-holiday.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**罗技 MX Master 4 Creator Edition** 在鼠标表面印上隐藏日历，把「世界摄影日」这类创作者节点做成可触摸的实体彩蛋。鼠标从纯输入工具转向带情绪价值的桌面物件，是 3C 配件做差异化叙事的一个可借鉴样本。",
+        "url": "https://www.yankodesign.com/2026/12/06/logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it/?utm_source=rss&utm_medium=rss&utm_campaign=logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/mx_master_4_creator_edition_1.jpg"
+      },
+      {
+        "brief": "**Pebble Index 01 戒指售价 75 美元**，把 AI 代理戴到指尖，可做笔记与提醒，即使不用 AI 也能当普通戒指佩戴。AI 可穿戴从胸针、耳机继续向戒指形态渗透，是观察「最小化 AI 输入载体」的关键样本。",
+        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+        "source": "TechCrunch",
+        "score": 4,
+        "recurring": true,
+        "tier": "AI 硬件",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
+      },
+      {
+        "brief": "**Dyson 的 AI 牙刷 CameraJet 停售三个月后回归**，Wired 披露失败元凶是一个成本仅几美分的零件，却可能让公司损失数百万美元。头部品牌在 AI 硬件上的品控翻车复盘，对做智能硬件的团队是难得的反面教材。",
+        "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+        "source": "Wired",
+        "score": 3,
+        "recurring": true,
+        "tier": "AI 硬件",
+        "image": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/191:100/w_1280,c_limit/Pump%20and%20tubes.png"
+      },
+      {
+        "brief": "**AULUMU 芳纶纤维 Galaxy Z Fold 8 手机壳**被 Android Authority 称为测过最酷的折叠屏壳，靠简单热力学原理帮 Fold 8 降温。折叠屏壳把「散热」做成可讲的核心卖点，是配件品类从保护走向功能化的清晰方向。",
+        "url": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": true,
+        "tier": "新锐产品",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Z-Fold-8-Aulumu-Case-2.jpg"
+      },
+      {
+        "brief": "Yanko 盘点 **12 月 5 款最佳桌面小物**，聚焦「手会反复去够」的那类桌面配件——充电线、读卡器等。这类榜单是观察桌面 3C 配件真实使用场景与购买动机的轻量切口，适合做选品灵感池。",
+        "url": "https://www.yankodesign.com/2026/12/06/5-best-desk-gadgets-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-desk-gadgets-of-december-2026",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/best-desk-gadgets-of-december-2026/5_best_gadgets_december_yanko_design_hero.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://media.wired.com/photos/6aee6950f3308d4d3049680f/191:100/w_1280,c_limit/Your-Holiday-Travels-Need-a-Power-Bank,-and-My-Favorite-Has-Never-Been-Cheaper.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-07",
-    "items": [
-      {
-        "brief": "**Gentle Monster** 公布其「Intelligent Eyewear」将于 **11 月 12 日开启预售**，等于替 Google 提前泄露了 Android XR 眼镜的上市节奏。眼镜品牌与科技巨头联手做 AI 眼镜，是今年最值得盯的品类变量。",
-        "url": "https://www.engadget.com/2309631/googles-eyewear-partners-cant-keep-a-lid-on-its-smart-glasses-plans/",
-        "source": "Engadget",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.engadget.com/img/gallery/googles-eyewear-partners-cant-keep-a-lid-on-its-smart-glasses-plans/l-intro-1793994268.jpg"
-      },
-      {
-        "brief": "Engadget 评测 **Anker Soundcore Space 2 Pro**，结论是「花更少的钱办更大的事」，语音清晰度表现突出，整体属于略高于平均水准的头戴耳机。Anker 在音频配件上的性价比打法，对图拉斯的配件生态是直接参照。",
-        "url": "https://www.engadget.com/2309011/anker-soundcore-space-2-pro-review/",
-        "source": "Engadget",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.engadget.com/img/gallery/anker-soundcore-space-2-pro-review-big-bang-for-less-bucks/l-intro-1793975820.jpg"
-      },
-      {
-        "brief": "Engadget 评测 **Samsung Galaxy Watch Ultra 2**，称其以高亮屏幕与续航表现「重新定义了智能手表续航标准」。穿戴硬件的续航竞赛会直接牵动充电配件的形态与功率需求。",
-        "url": "https://www.engadget.com/2306413/samsung-galaxy-watch-ultra-2-review-2026/",
-        "source": "Engadget",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.engadget.com/img/gallery/samsung-galaxy-watch-ultra-2-review-the-new-standard-for-smartwatch-battery-life/l-intro-1793802591.jpg"
-      },
-      {
-        "brief": "**Raven Prism** 智能眼镜把一台 **Linux 电脑**塞进眼角，主打「手上沾满面粉也能查菜谱」这类触屏失效场景。脱离手机、自带算力的眼镜形态，是 AI 眼镜分叉出的新方向。",
-        "url": "https://www.yankodesign.com/2026/11/06/raven-prism-smart-glasses-put-a-linux-computer-in-the-corner-of-your-eye/?utm_source=rss&utm_medium=rss&utm_campaign=raven-prism-smart-glasses-put-a-linux-computer-in-the-corner-of-your-eye",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/raven-prism-smart-glasses-put-a-linux-computer-in-the-corner-of-your-eye/raven-prism-smart-glasses-05.jpg"
-      },
-      {
-        "brief": "**Eufy Window Camera E10** 正式开卖，售价 **80 美元**，贴在窗户上朝外拍，机身却留在室内——解决了户外摄像头取电与防盗的痛点。这种「室内机身+窗外视角」的形态创新，对智能家居硬件很有启发。",
-        "url": "https://www.engadget.com/2309176/eufys-clever-outdoor-security-camera-that-lives-inside-is-now-available-to-buy/",
-        "source": "Engadget",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.engadget.com/img/gallery/eufys-clever-outdoor-security-camera-that-lives-inside-is-now-available-to-buy/l-intro-1793981717.jpg"
-      },
-      {
-        "brief": "Oppo 首款 **云台相机**（内部代号 Fuyao）据爆料「即将发布」，定位口袋云台机，直接对标 DJI Osmo Pocket 系列，内部对成功率信心很高。手机厂商切入影像硬件新形态，会重塑便携影像配件的竞争格局。",
-        "url": "https://www.gsmarena.com/oppos_first_gimbal_camera_is_almost_ready_to_take_on_dji_and_insta360-news-75383.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/oppo-gimbal-camera/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "一款 **电动螺丝刀**用摄像头加 AI 自动识别该用哪个批头，把「找批头」这一步从手动试错变成自动判断。工具类硬件的 AI 化改造，是 3C 配件外延的一个有趣切口。",
-        "url": "https://www.reddit.com/r/gadgets/comments/1xlewga/this_electric_screwdriver_uses_a_camera_and_ai_to/",
-        "source": "Reddit",
-        "score": 2,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": ""
       }
     ]
   }

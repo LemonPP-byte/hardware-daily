@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-08",
+    "items": [
+      {
+        "brief": "**Meta 的 Muse Charm** 正式开售，设计团队由两位前 Apple 设计高管组成，主打「用硬件建立对模型的信任」。这是 Meta 把 AI 平台 Muse 做成实体消费设备的关键一步，AI 硬件的形态之争正在从耳机、胸针向更多佩戴/桌面载体扩散，值得关注其交互与定价策略。",
+        "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
+        "source": "Dezeen",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://static-2026.dezeen.com/uploads/2026/12/muse-charm-_dezeen_2364_sq-1024x1024.jpg"
+      },
+      {
+        "brief": "**Amazon Echo Time** 智能闹钟回到黑五历史低价，同批 Echo 音箱与屏类产品最高降 59%。入门智能家居硬件靠促销拉动渗透，是观察「低价智能硬件」价格带与形态竞争的好样本。",
+        "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Fitbit Edge** 首次大版本更新加入「自动睡眠模式」，检测到入睡即自动熄屏并关闭来电、通知与抬腕亮屏。无屏/低干扰可穿戴的软件体验正在补齐，对智能穿戴配件生态有参考价值。",
+        "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Tacit 耳机** 通过耳罩内的发射器在头部两侧传递无线电波，靠嘴唇、舌头与下颌的动作扰动信号来「读唇」识别无声说话。把 AI 输入从麦克风拾音转向生物信号，是 AI 可穿戴交互形态的一次大胆尝试。",
+        "url": "https://www.core77.com/posts/146309/These-Tacit-Headphones-Can-Read-Your-Lips",
+        "source": "Core77",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://s3files.core77.com/blog/images/1865482_81_146309_wwXi8K9Cl.jpg"
+      },
+      {
+        "brief": "新罕布什尔州司法部正审查 **Apple Watch 新增的常听 AI 功能**，并就其是否触及该州录音同意法规联系 Apple。AI 可穿戴的合规边界正在被监管实打实地测试，直接影响后续 AI 硬件功能设计。",
+        "url": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-live-rewind-demo.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**Analogue DAC** 将于 12 月 9 日以 **90 美元**重新发售，把 HDMI 信号转成 RGB、BNC、分量、复合与 S-Video，让 Game Boy 等老主机接回 CRT 电视。复古游戏外设的小众刚需，是配件类「反向现代化」的典型思路。",
+        "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_wQH9PcoXd5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**KeyForge MK-01 宏键盘** 针对设计软件里频繁的三键组合，把常用操作收拢到独立小键盘上，减少手指在键盘上的「扭麻花」。桌面效率配件是 3C 配件里复购与话题度都不错的方向。",
+        "url": "https://www.yankodesign.com/2026/12/07/keyforges-mk-01-macropad-lets-you-skip-the-three-key-shuffle/?utm_source=rss&utm_medium=rss&utm_campaign=keyforges-mk-01-macropad-lets-you-skip-the-three-key-shuffle",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/keyforges-mk-01-macropad-lets-you-skip-the-three-key-shuffle/keyforge-macropad-mk-01-08.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://media.wired.com/photos/6aee3d12f8a94dfe58ce6d81/191:100/w_1280,c_limit/SM_MagneticCameraStrap30mm_WANDRD%20SOURCE%20Wandrd.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "items": [
-      {
-        "brief": "**Anker MagGo 2 Pro** 上手：10000mAh 容量、**25W MagSafe 快充**、主动散热加智能显示屏，官方称是市面上最快最凉的无线充电宝。对图拉斯而言这是磁吸充电宝赛道最直接的对标产品，主动散热+屏显的堆料方向值得拆解。",
-        "url": "https://9to5mac.com/2026/11/07/anker-maggo-2-pro-fast-magsafe-charger-for-iphone/",
-        "source": "9to5Mac",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/DSC04231-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**Baseus Sleep SK1** 主打不塞耳朵的睡前音频，把助眠声音从耳机搬到枕头/床头场景。倍思在充电配件之外做睡眠音频硬件，是3C配件品牌向智能硬件延伸的典型样本，形态创新值得关注。",
-        "url": "https://www.yankodesign.com/2026/11/07/baseus-sleep-sk1-brings-bedtime-audio-without-earbuds/?utm_source=rss&utm_medium=rss&utm_campaign=baseus-sleep-sk1-brings-bedtime-audio-without-earbuds",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/baseus-sleep-sk1-brings-bedtime-audio-without-earbuds/baseus-sleep-01.jpg"
-      },
-      {
-        "brief": "**Gentle Monster** 联手 Joaquin Phoenix 出演短片，为三星 **Android XR 眼镜**预热造势。三星把智能眼镜做成时尚单品来卖，这种「眼镜品牌联名」路径会直接影响配件与穿戴生态的竞争格局。",
-        "url": "https://www.androidauthority.com/joaquin-phoenix-smart-glasses-teaser-3732678/",
-        "source": "Android Authority",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/05/IMG_1421.jpg?w=500"
-      },
-      {
-        "brief": "**Aina 智能戒指**把屏幕、摇杆和麦克风塞进戒指，可语音操控 AI agent、接电话、在 Mac 上听写笔记。把 AI 交互从手机挪到手指上的实体形态，是可穿戴 AI 硬件里少见的激进尝试。",
-        "url": "https://techcrunch.com/2026/11/05/ainas-smart-ring-has-a-screen-a-joystick-and-a-mic-so-you-can-talk-to-ai-agents/",
-        "source": "TechCrunch",
-        "score": 4,
-        "recurring": true,
-        "tier": "AI 硬件",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/11/Aina-Ring-Hands.jpeg?resize=1200,805"
-      },
-      {
-        "brief": "The Verge 上手 **The90 Gem 项链**，用紫外线追踪提醒你阳光对健康的影响，而不只是晒黑。把 UV 传感做成日常佩戴的饰品形态，是智能穿戴往「健康+配饰」方向走的清晰信号。",
-        "url": "https://www.theverge.com/tech/1023230/the90-gem-necklace-hands-on-impressions",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268829_The90_Gem_SVasani_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "9to5Mac 实测一批 **iPhone Duo 手机壳**，称折叠形态让手机壳「重新变得好玩」，各家在形状、材质、功能上疯狂试错。新形态刚起步正是配件品牌抢定义权的窗口期，对图拉斯的壳类规划有直接参考价值。",
-        "url": "https://9to5mac.com/2026/11/07/hands-on-i-tested-a-bunch-of-iphone-duo-cases-these-are-my-favorites-video/",
-        "source": "9to5Mac",
-        "score": 4,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Cases-FI.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**Ecoflow Rapid Pro 充电宝**降价 80 美元，主打大容量、可伸缩 USB-C 线和快充。可伸缩线材把「带线」这件事做进机身，是充电宝形态上的实用创新，也是图拉斯充电品类的直接竞品动向。",
-        "url": "https://www.wired.com/story/ecoflow-rapid-pro-deal-november-2026/",
-        "source": "Wired",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://media.wired.com/photos/6aee6950f3308d4d3049680f/191:100/w_1280,c_limit/Your-Holiday-Travels-Need-a-Power-Bank,-and-My-Favorite-Has-Never-Been-Cheaper.jpg"
       }
     ]
   }

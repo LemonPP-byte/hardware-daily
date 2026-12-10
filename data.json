@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-10",
+    "items": [
+      {
+        "brief": "**Samsung Android XR 智能眼镜**今日在美国正式开售，韩国市场已出现快速售罄的强劲需求。作为头部大厂首款真正落地的 XR 眼镜消费产品，它的销售表现将直接验证「AI+可穿戴」形态的市场接受度，对图拉斯在智能穿戴与配件生态的布局有强参考价值。",
+        "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/",
+        "source": "Android Authority",
+        "score": 5,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-Intelligent-Eyewear-14-scaled.jpg"
+      },
+      {
+        "brief": "**Baseus Security V2 Pro 4K 行车记录仪**用可充电电池加集成太阳能板实现两周驻车监控，不消耗车辆电瓶，并新增第三颗摄像头覆盖车内。充电品牌向车载智能硬件延伸的典型样本，太阳能+电池的组合思路对图拉斯车载充电与配件线有直接启发。",
+        "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseus1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Anker 140W 四口充电器**降至 59.99 美元（直降 30 美元，持平历史最低），单口可同时为两台笔记本供电。头部充电品牌在旅行场景用「一充多设备」打价格战，是图拉斯 GaN 多口充电产品定价与卖点设计的直接对标信号。",
+        "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/anker140wcharger.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Xiaomi 智能眼镜**配备 4K 摄像头与眼动追踪，直接对标 Meta Ray-Bans。手机大厂把 AI 眼镜做成带高清拍摄与眼动交互的独立形态，意味着智能眼镜赛道竞争升级，对图拉斯在智能穿戴与配套配件上的机会判断很关键。",
+        "url": "https://www.yankodesign.com/2026/12/09/xiaomis-smart-glasses-have-a-4k-camera-eye-tracking-and-take-aim-at-metas-ray-bans/?utm_source=rss&utm_medium=rss&utm_campaign=xiaomis-smart-glasses-have-a-4k-camera-eye-tracking-and-take-aim-at-metas-ray-bans",
+        "source": "Yanko Design",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/xiaomis-smart-glasses-have-a-4k-camera-eye-tracking-and-take-aim-at-metas-ray-bans/xiaomi_ai_glasses_pro_1.jpeg"
+      },
+      {
+        "brief": "**OPPO 口袋云台相机**预告以 1 英寸传感器加双摄挑战 DJI Osmo Pocket，把手机影像战火烧到独立便携相机品类。手机厂商入局口袋云台相机，可能催生新的便携影像硬件生态与配件需求，值得图拉斯关注其形态与配件机会。",
+        "url": "https://www.androidauthority.com/oppo-pocket-gimbal-camera-teaser-3745009/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/DJI-OSmo-Pocket-4P.jpg"
+      },
+      {
+        "brief": "**Rugged iPhone 电池壳**重新带回被磁吸充电宝取代的一体化设计，把电池与保护壳合二为一。在磁吸充电宝成为主流的当下，这种「壳电一体」的复古思路提供了差异化卖点，对图拉斯手机壳与充电配件的产品组合有直接借鉴意义。",
+        "url": "https://www.yankodesign.com/2026/12/10/this-rugged-iphone-battery-case-brings-back-a-design-magnetic-power-banks-left-behind/?utm_source=rss&utm_medium=rss&utm_campaign=this-rugged-iphone-battery-case-brings-back-a-design-magnetic-power-banks-left-behind",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-rugged-iphone-battery-case-brings-back-a-design-magnetic-power-banks-left-behind/mophie-juice-pack-extreme-iphone-18-pro-pro-max-battery-case-05.jpg"
+      },
+      {
+        "brief": "**iPhone Duo 皮革手账壳**把数字笔记做成翻开的皮革笔记本质感，用材质与开合仪式感唤起纸笔书写的情怀。折叠屏配件正从纯保护转向「形态+情绪价值」，是图拉斯在折叠屏手机壳品类做差异化设计的灵感来源。",
+        "url": "https://www.yankodesign.com/2026/12/10/this-iphone-duo-case-gives-digital-notes-the-look-of-a-leather-journal/?utm_source=rss&utm_medium=rss&utm_campaign=this-iphone-duo-case-gives-digital-notes-the-look-of-a-leather-journal",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-iphone-duo-case-gives-digital-notes-the-look-of-a-leather-journal/magnetic-leather-journal-case-iphone-duo-06.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/covani-fan-concept-looks-like-a-shoulder-bag-until-you-unfold-it/coani-portable-fan-concept-05.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "items": [
-      {
-        "brief": "**Intricuit Magic Screen** 用 MacBook 屏幕周围的磁吸结构，把任何 MacBook 变成支持手写的触屏，售价 **179 美元**。对 3C 配件厂商而言，这是「用磁吸+外设把存量设备升级」的典型思路，与图拉斯磁吸配件能力高度契合。",
-        "url": "https://www.yankodesign.com/2026/11/09/the-179-magic-screen-gives-any-macbook-a-touchscreen-with-stylus-support/?utm_source=rss&utm_medium=rss&utm_campaign=the-179-magic-screen-gives-any-macbook-a-touchscreen-with-stylus-support",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/the-179-magic-screen-gives-any-macbook-a-touchscreen-with-stylus-support/intricuit_magic_screen_1.jpeg"
-      },
-      {
-        "brief": "**Baseus Picogo AM71** 磁吸充电宝在亚马逊降至 **49.99 美元**，为今年最低价，主打 10000mAh 超薄机身。倍思在磁吸充电宝上的价格战与形态迭代，是图拉斯充电类产品最直接的竞品信号。",
-        "url": "https://www.androidauthority.com/baseus-picogo-am71-magnetic-power-bank-deal-3733045/",
-        "source": "Android Authority",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": ""
-      },
-      {
-        "brief": "三星为 **Galaxy Buds4 Pro** 推出与歌手 Nina Chuba 联名的限量版，全球仅 **2000 台**，售价维持 **249 欧元** 不加价。限量联名是成熟音频配件拉高话题度的常用打法，值得关注其营销与配色策略。",
-        "url": "https://www.gsmarena.com/samsung_made_limited_edition_galaxy_buds4_pro_with_nina_chuba-news-75409.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-buds4-pro-nina-chuba-limited-edition/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**Aina 智能戒指** 把屏幕、摇杆和麦克风塞进戒指，可语音操控 AI agent、接电话、在 Mac 上听写笔记。把 AI 交互从手机搬到手指上的形态，是 AI 可穿戴里少见的「有屏+有操控」方案。",
-        "url": "https://techcrunch.com/2026/11/05/ainas-smart-ring-has-a-screen-a-joystick-and-a-mic-so-you-can-talk-to-ai-agents/",
-        "source": "TechCrunch",
-        "score": 4,
-        "recurring": true,
-        "tier": "AI 硬件",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/11/Aina-Ring-Hands.jpeg?resize=1200,805"
-      },
-      {
-        "brief": "Snap 的 **Specs** 今秋正式走向市场，TechCrunch 上手称其虽然依旧贵得离谱，但佩戴舒适度比前几代大幅改善。AR 眼镜从概念走向可穿戴体验优化，对智能硬件配件形态有参考价值。",
-        "url": "https://techcrunch.com/2026/11/08/if-snaps-specs-are-still-ridiculously-expensive-theyre-also-a-lot-more-comfortable-than-they-used-to-be/",
-        "source": "TechCrunch",
-        "score": 3,
-        "recurring": true,
-        "tier": "AI 硬件",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/06/SPECS27_52_Front_View81.png?resize=1200,675"
-      },
-      {
-        "brief": "**8BitDo** 推出 **40 美元** 的 Xbox 有线手柄，带耳机孔与防漂移摇杆。在配件普遍涨价的背景下，用低价+耐用性切入游戏外设，是性价比型 3C 配件的典型打法。",
-        "url": "https://www.yankodesign.com/2026/11/09/8bitdos-40-xbox-controller-has-a-cable-a-headphone-jack-and-drift-resistant-sticks/?utm_source=rss&utm_medium=rss&utm_campaign=8bitdos-40-xbox-controller-has-a-cable-a-headphone-jack-and-drift-resistant-sticks",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/658457/8bitdo_ultimate_3c_wired_controller_1.jpg"
-      },
-      {
-        "brief": "Engadget 提醒消费者**别买还在用 micro USB 的数码产品**，指出 USB-C 已基本完成替代。对充电与配件厂商而言，这是接口标准收敛的明确信号，直接影响线材与充电头的产品规划。",
-        "url": "https://www.engadget.com/2307748/why-avoid-buying-micro-usb-gadgets/",
-        "source": "Engadget",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.engadget.com/img/gallery/why-you-probably-shouldnt-buy-gadgets-with-micro-usb-ports/l-intro-1793654155.jpg"
       }
     ]
   }

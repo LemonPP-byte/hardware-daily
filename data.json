@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-12",
+    "items": [
+      {
+        "brief": "**Android 18 Beta 1** 埋下统一无线充电接口的伏笔，新增 HAL 可让任意安卓手机获得 Pixel 式慢充提示与**风扇控制**。若落地，无线充电体验将从厂商私有走向标准化，直接影响第三方 MagSafe 类配件的兼容逻辑与卖点设计。",
+        "url": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-snap-wireless-qi2-desk-charger-with-pixel-10.jpg"
+      },
+      {
+        "brief": "**Samsung Galaxy Buds 4** 系列据报正在为**睡眠检测**做准备，功能或沿用 Galaxy Buds On 的方案。耳机从听音工具向健康监测终端延伸，是穿戴品类边界扩张的又一信号。",
+        "url": "https://www.androidauthority.com/galaxy-buds-4-prepped-for-sleep-detection-3745678/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Galaxy-Buds-4-Pro.-Black-on-the-corner-of-a-table.jpg"
+      },
+      {
+        "brief": "**Nothing Headphone (1)** 在亚马逊直降 130 美元、约 43% off，**持平历史最低价**。头部新锐音频品牌用激进折扣冲量，是观察其定价弹性与渠道策略的好样本。",
+        "url": "https://www.androidauthority.com/nothing-headphone-1-offer-3745711/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2025/06/Nothing-Headphone-1-halo-image.jpg"
+      },
+      {
+        "brief": "The Verge 上手 **Meta Muse Charm** 一周后给出困惑评价：设备确实可爱，但**说不清它到底为谁而做**。AI 陪伴硬件的「形态讨喜」与「真实需求」之间的落差，正是这一品类最值得警惕的坑。",
+        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "Meta 称 **Instinct** 属于「通用 AI 助手」，因此在美国及多数国家禁止其使用 **WhatsApp** 平台。AI 硬件创业者在巨头生态夹缝中的生存空间问题，正从产品竞争升级为平台准入之争。",
+        "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+        "source": "Engadget",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg"
+      },
+      {
+        "brief": "一款**竖屏手机手柄**在加入**模拟摇杆**的同时保留了十字键，解决拇指遮挡屏幕的老问题。手游外设正在从「能玩」走向「手感还原掌机」，是 3C 配件里被低估的细分机会。",
+        "url": "https://www.yankodesign.com/2026/12/11/this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad/?utm_source=rss&utm_medium=rss&utm_campaign=this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad/gamego-mobile-controller-02.jpg"
+      },
+      {
+        "brief": "**Nocs Portal AFN7** 是一款无屏运动相机，握把做了便于戴手套抓握的镂空造型，外形被评价为「形式追随功能且不好看」。在 GoPro 主导的品类里，用极端功能主义造型做差异化，值得配件与影像硬件团队参考。",
+        "url": "https://www.core77.com/posts/146329/Nocs-Strange-Looking-Portal-AFN7-Camera-is-Form-Follows-Function-and-Ugly",
+        "source": "Core77",
+        "score": 2,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://s3files.core77.com/blog/images/1865856_81_146329_huBZoC97H.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://static-2026.dezeen.com/uploads/2026/11/sq-sony-mdr-3r-headphones_dezeen_2364_col_0-1024x1024.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "items": [
-      {
-        "brief": "**Nothing** CEO Carl Pei 放出首款 **无屏 AI 原生设备**的完整外观：拉丝金属机身、圆角造型，确认下月发布。Nothing 从手机配件跨到 AI 硬件形态，是今年最值得盯的新品类信号。",
-        "url": "https://www.gsmarena.com/heres_your_first_look_at_nothings_upcoming_screenless_ainative_device-news-75439.php",
-        "source": "GSMArena",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/nothing-ai-device-design/-184x111/gsmarena_00.jpg"
-      },
-      {
-        "brief": "Sharge **Pixel 140W GaN 充电器**在亚马逊与官网降至 **69.88/69.90 美元**（省 24 美元），67W 版 19.90 美元、100W 版 59.90 美元。复古像素外观的氮化镓充电头，是充电类里少见的「颜值驱动购买」样本。",
-        "url": "https://www.theverge.com/gadgets/1031301/sharge-140w-gan-charger-lenovo-yoga-mini-desktop-pc-deal-sale",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/sharge-pixel-140-charger-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "小米确认 11 月 17 日巴黎发布会除 18 Pro 系列外，还将带来 **Watch S5 41mm**、**Smart Band 11** 和 Xiaomi Clip 耳夹耳机，以及米家智能家电。穿戴+音频配件齐发，是图拉斯在 3C 配件侧的直接对标动向。",
-        "url": "https://www.gsmarena.com/xiaomi_watch_s5_41mm_xiaomi_smart_band_11_xiaomi_clip_earbuds_will_be_at_next_weeks_event_too-news-75442.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/xiaomi-watch-band-clip-november-17/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**SlashVibe** 把 AI 工作流做成一块专属屏幕加可拆卸语音控制器，让 AI 对话从手机里独立出来。专用屏+分离式语音硬件的组合，是 AI 终端形态的一个新解法，值得关注交互定义。",
-        "url": "https://www.yankodesign.com/2026/11/11/slashvibe-gives-ai-work-a-dedicated-screen-and-a-detachable-voice-controller/?utm_source=rss&utm_medium=rss&utm_campaign=slashvibe-gives-ai-work-a-dedicated-screen-and-a-detachable-voice-controller",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/slashvibe-gives-ai-work-a-dedicated-screen-and-a-detachable-voice-controller/SlashVibe-hero.jpg"
-      },
-      {
-        "brief": "Wired 记者用 OpenAI 模型训练 **Microduck** 机器鸭，让它摇摇摆摆走路并兼职「猫咪管家」。小型具身智能玩具的入门门槛被拉低，是 AI 陪伴硬件里成本最低、最容易量产的一类形态。",
-        "url": "https://www.wired.com/story/i-trained-a-microduck-to-be-my-cats-butler/",
-        "source": "Wired",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://media.wired.com/photos/6af37240c46e83fb6f2598a7/191:100/w_1280,c_limit/AI-Lab-I-Trained-Simulated-Microduck-to-Dance-and-Do-Other-Fun-Things-Business.jpg"
-      },
-      {
-        "brief": "**Home Assistant Connect AUX-2** 售价 **69 美元**，把老音箱、老电视接入智能家居，让闲置 hi-fi 系统「二次上岗」。低价多功能桥接盒，是智能家居配件里复购逻辑清晰的一类。",
-        "url": "https://www.androidauthority.com/home-assistant-connect-aux-2-launch-3733837/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/07/HomeAssistant-widget-with-temperature-readout-scaled.jpeg"
-      },
-      {
-        "brief": "**Knit** 推出 **999 美元** 杜比全景声回音壁，机身外包一层针织毛衣，直接对抗「黑色塑料条」的客厅审美疲劳。把家电做成家居软装，是配件类提升溢价的一条可复制路径。",
-        "url": "https://www.yankodesign.com/2026/11/11/knits-999-dolby-atmos-soundbar-comes-wrapped-in-a-woven-sweater/?utm_source=rss&utm_medium=rss&utm_campaign=knits-999-dolby-atmos-soundbar-comes-wrapped-in-a-woven-sweater",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/658700/knit_soundbar_1.jpg"
       }
     ]
   }

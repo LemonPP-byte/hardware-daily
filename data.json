@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "brief": "**Apple HomeView** 智能屏迎来首个大版本更新 27.3，用户可直接与 **ChatGPT、Gemini、Claude** 等第三方 AI 助手语音对话。智能屏从「语音助手终端」升级为「多模型 AI 入口」，是智能家居硬件交互范式的重要转向。",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "source": "The Verge",
+        "score": 5,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**OnePlus Turbo 7 Pro** 官方公布设计与配色，最大亮点是配套一款 **pin 接口外接散热风扇**，机身本身不带主动散热。手机性能释放从「内置」转向「可插拔配件」，为散热类 3C 配件打开新的产品形态空间。",
+        "url": "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-turbo-7-pro-design-colors-features/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "**Huawei FreeBuds 7** 随 Pura X Max 一同全球上市，同时 **FreeClip 2** 推出 Color Play 新配色、FreeClip 2S 新增玫瑰金。耳夹式开放耳机持续扩充配色矩阵，说明该形态已进入靠外观差异化拉动复购的阶段。",
+        "url": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-q4-launch-earbuds/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "**Qring Titan 2 Duo** 是一款双色智能戒指，主打与日常首饰的搭配感。智能戒指正从「运动追踪器」向「可佩戴珠宝」演进，外观与材质成为继健康功能之后的第二竞争维度。",
+        "url": "https://www.yankodesign.com/2026/12/11/qring-titan-2-duo-is-a-two-tone-smart-ring-that-plays-well-with-jewelry/?utm_source=rss&utm_medium=rss&utm_campaign=qring-titan-2-duo-is-a-two-tone-smart-ring-that-plays-well-with-jewelry",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/qring-titan-2-duo-is-a-two-tone-smart-ring-that-plays-well-with-jewelry/qring-two-tone-smart-ring-titan-2-duo-05.jpg"
+      },
+      {
+        "brief": "**Oura** 在与 **Ultrahuman** 的智能戒指专利战中遭遇美国专利局不利裁定，但并未自动解除对 Ultrahuman Ring Air 的进口禁令，Oura 表示必要时将上诉。头部玩家专利护城河出现松动，智能戒指赛道格局可能生变。",
+        "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+        "source": "TechCrunch",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://techcrunch.com/wp-content/uploads/2023/07/uh-ring-air-hand.jpg?resize=1200,924"
+      },
+      {
+        "brief": "**Keychron B0 Max** 把数字小键盘做成「按需出现」的模块，需要录入长串数字时才展开，平时保持桌面紧凑。可拆卸/可收纳的桌面输入配件思路，对桌面 3C 配件的模块化设计有直接借鉴价值。",
+        "url": "https://www.yankodesign.com/2026/12/11/keychron-b0-max-adds-a-number-pad-to-your-desk-only-when-you-need-it/?utm_source=rss&utm_medium=rss&utm_campaign=keychron-b0-max-adds-a-number-pad-to-your-desk-only-when-you-need-it",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/keychron-b0-max-adds-a-number-pad-to-your-desk-only-when-you-need-it/keychron-b0-max-wireless-keypad-06.jpg"
+      },
+      {
+        "brief": "**XPPen Magic Studio 16** 把一整台 **Windows PC** 塞进数位屏里，省去外接主机的步骤。创作类平板从「显示器配件」走向「一体化工作站」，是 3C 配件向高单价整机延伸的一个观察样本。",
+        "url": "https://www.yankodesign.com/2026/12/11/xppen-magic-studio-16-puts-a-full-windows-pc-inside-a-drawing-tablet/?utm_source=rss&utm_medium=rss&utm_campaign=xppen-magic-studio-16-puts-a-full-windows-pc-inside-a-drawing-tablet",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/xppen-magic-studio-16-puts-a-full-windows-pc-inside-a-drawing-tablet/xppen-magic-studio-16-01.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/658700/knit_soundbar_1.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "items": [
-      {
-        "brief": "**Ring 室内无人机摄像头**回归，售价 **250 美元**，可在屋内飞行巡逻监控，另有面向企业的 Rover Cam 复用亚马逊 Astro 机器人的内部结构。把安防摄像头从固定点位变成可移动视角，是智能家居硬件形态的一次明显跃迁。",
-        "url": "https://www.wired.com/story/ring-robotics-drone-cam-rover-cam/",
-        "source": "Wired",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://media.wired.com/photos/6af233321b32910f5c003593/191:100/w_1280,c_limit/Ring-Drone-Cam-Gear-DSC_0211.jpg"
-      },
-      {
-        "brief": "**Google Pixel Tag** 正式开卖，单个 **29.99 美元**、四件套有折扣，支持 UWB 与蓝牙，接入 Find Hub 网络。这是 Android 阵营对标 AirTag 的官方答案，将直接搅动追踪配件这一 3C 配件细分市场。",
-        "url": "https://www.theverge.com/tech/1030766/google-pixel-tag-tracker-find-hub-uwb-bluetooth-sounding",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/pixeltag2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "Meta 警告部分 **AI 眼镜**进水后可能**过热**，将通过软件更新提示受影响用户并引导至客服做整机更换。这是 AI 眼镜品类首次公开的可靠性问题，对做穿戴与配件的厂商是重要的散热与防护设计警示。",
-        "url": "https://www.engadget.com/2312864/meta-warns-some-of-its-ai-glasses-may-get-too-warm-if-they-get-wet/",
-        "source": "Engadget",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.engadget.com/img/gallery/meta-warns-some-of-its-ai-glasses-may-get-too-warm-if-they-get-wet/l-intro-1794347917.jpg"
-      },
-      {
-        "brief": "OKA 推出 **Mori AI 家用机器人**，外形像一盏当代台灯，主打陪伴：回家时打招呼、随音乐舞动、播放自然音效。把 AI 陪伴硬件做成家居灯具形态，绕开了「桌面机器人」的突兀感，是形态创新样本。",
-        "url": "https://www.dezeen.com/2026/11/10/okaq-mori-ai-home-robot-lamp/",
-        "source": "Dezeen",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://static-2026.dezeen.com/uploads/2026/11/oka-mori-robot-lamp_dezeen_2364_sq-1-1024x1024.jpg"
-      },
-      {
-        "brief": "SpaceX 发布 **Starlink Mini 2**，把天线、Wi-Fi 路由和**可换电池**集成进约笔记本大小的机身，邀请页显示定价 **999 美元**，含一年 Roam Unlimited 服务。可换电池设计让移动联网终端的续航逻辑向充电宝靠拢。",
-        "url": "https://www.theverge.com/tech/1031028/spacex-starlink-mini-2-satellite-internet-terminal-hot-swap-battery",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/starlinkmini2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "新加坡公司 Flint 推出**可充电纸电池**，以植物来源的**纤维素**为基底，不使用锂。若能量产落地，将给充电宝、便携配件带来材料层面的新叙事，值得作为充电品类的长期技术风向跟踪。",
-        "url": "https://www.yankodesign.com/2026/11/10/flints-rechargeable-paper-battery-works-without-lithium/?utm_source=rss&utm_medium=rss&utm_campaign=flints-rechargeable-paper-battery-works-without-lithium",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/flints-rechargeable-paper-battery-works-without-lithium/flint-01.jpg"
-      },
-      {
-        "brief": "**COVANI 风扇**概念把手持风扇做成**可折叠肩包**形态，展开才显出风扇本体，解决手持风扇「与穿搭不搭」的尴尬。把季节性小家电做成随身配饰，是配件品类提升购买欲的典型思路。",
-        "url": "https://www.yankodesign.com/2026/11/10/covani-fan-concept-looks-like-a-shoulder-bag-until-you-unfold-it/?utm_source=rss&utm_medium=rss&utm_campaign=covani-fan-concept-looks-like-a-shoulder-bag-until-you-unfold-it",
-        "source": "Yanko Design",
-        "score": 2,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/covani-fan-concept-looks-like-a-shoulder-bag-until-you-unfold-it/coani-portable-fan-concept-05.jpg"
       }
     ]
   }

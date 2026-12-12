@@ -3,67 +3,67 @@
     "date": "2026-12-12",
     "items": [
       {
-        "brief": "**Android 18 Beta 1** 埋下统一无线充电接口的伏笔，新增 HAL 可让任意安卓手机获得 Pixel 式慢充提示与**风扇控制**。若落地，无线充电体验将从厂商私有走向标准化，直接影响第三方 MagSafe 类配件的兼容逻辑与卖点设计。",
-        "url": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
-        "source": "Android Authority",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-snap-wireless-qi2-desk-charger-with-pixel-10.jpg"
-      },
-      {
-        "brief": "**Samsung Galaxy Buds 4** 系列据报正在为**睡眠检测**做准备，功能或沿用 Galaxy Buds On 的方案。耳机从听音工具向健康监测终端延伸，是穿戴品类边界扩张的又一信号。",
-        "url": "https://www.androidauthority.com/galaxy-buds-4-prepped-for-sleep-detection-3745678/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Galaxy-Buds-4-Pro.-Black-on-the-corner-of-a-table.jpg"
-      },
-      {
-        "brief": "**Nothing Headphone (1)** 在亚马逊直降 130 美元、约 43% off，**持平历史最低价**。头部新锐音频品牌用激进折扣冲量，是观察其定价弹性与渠道策略的好样本。",
-        "url": "https://www.androidauthority.com/nothing-headphone-1-offer-3745711/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2025/06/Nothing-Headphone-1-halo-image.jpg"
-      },
-      {
-        "brief": "The Verge 上手 **Meta Muse Charm** 一周后给出困惑评价：设备确实可爱，但**说不清它到底为谁而做**。AI 陪伴硬件的「形态讨喜」与「真实需求」之间的落差，正是这一品类最值得警惕的坑。",
-        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "brief": "**Matic** 从扫地机跨到带双臂的家务机器人，预告明年春季发布，配摄像头与两只大眼睛，主打「A helping hand」。扫地机厂商向**具身智能**延伸，是图拉斯判断家用机器人形态演进的重要信号。",
+        "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
         "source": "The Verge",
         "score": 4,
         "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "tier": "每日头条",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "brief": "Meta 称 **Instinct** 属于「通用 AI 助手」，因此在美国及多数国家禁止其使用 **WhatsApp** 平台。AI 硬件创业者在巨头生态夹缝中的生存空间问题，正从产品竞争升级为平台准入之争。",
-        "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-        "source": "Engadget",
+        "brief": "**SwitchBot Hub 4** 把彩色小屏、旋钮和四个快捷键塞进一个 Matter 桥接中枢，让 Apple Home 有了物理控制入口。智能家居从纯 App 操作回到「有旋钮有按键」的实体交互，是配件类可借鉴的形态。",
+        "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/SwitchBot-Hub-4-2.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "华为做了一款对标「Apple Watch Air」的轻薄手表，9to5Mac 评价外观亮眼但整体设计存疑。头部厂商抢先填补 Apple 尚未推出的轻薄表形态，值得关注智能穿戴的轻薄化竞争。",
+        "url": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/watch-air.webp?w=1600"
+      },
+      {
+        "brief": "**Pebble Index 01** 以 75 美元把 AI agent 做成戒指，主打记笔记与提醒，即使不用 AI 也能当普通记录工具。低价 AI 戒指把可穿戴 AI 从概念拉到可购买价位，是 AI 硬件形态的重要参考。",
+        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+        "source": "TechCrunch",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
+      },
+      {
+        "brief": "**TDM Neo** 是一副可扭转成无线音箱的二合一耳机，评测称低音表现抢眼。耳机与音箱的形态融合是便携音频的新尝试，对配件厂商探索「一物多用」有启发。",
+        "url": "https://www.yankodesign.com/2026/12/11/tdm-neo-review-these-2-in-1-headphones-twist-into-a-wireless-speaker-but-the-bass-stole-the-show/?utm_source=rss&utm_medium=rss&utm_campaign=tdm-neo-review-these-2-in-1-headphones-twist-into-a-wireless-speaker-but-the-bass-stole-the-show",
+        "source": "Yanko Design",
         "score": 3,
         "recurring": false,
         "tier": "AI 硬件",
-        "image": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg"
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/tdm-neo-2-in-1-headphones-speaker-review/tdm_neo_headphones_review_0.jpg"
       },
       {
-        "brief": "一款**竖屏手机手柄**在加入**模拟摇杆**的同时保留了十字键，解决拇指遮挡屏幕的老问题。手游外设正在从「能玩」走向「手感还原掌机」，是 3C 配件里被低估的细分机会。",
-        "url": "https://www.yankodesign.com/2026/12/11/this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad/?utm_source=rss&utm_medium=rss&utm_campaign=this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad",
+        "brief": "一款**口袋大小的蓝牙鼠标**，专为只放得下笔记本的窄桌面设计。移动办公场景下的小型化外设仍有需求，是 3C 配件里「场景细分」的典型思路。",
+        "url": "https://www.yankodesign.com/2026/12/11/this-pocket-sized-bluetooth-mouse-is-made-for-desks-that-barely-fit-a-laptop/?utm_source=rss&utm_medium=rss&utm_campaign=this-pocket-sized-bluetooth-mouse-is-made-for-desks-that-barely-fit-a-laptop",
         "source": "Yanko Design",
         "score": 3,
         "recurring": false,
         "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad/gamego-mobile-controller-02.jpg"
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-pocket-sized-bluetooth-mouse-is-made-for-desks-that-barely-fit-a-laptop/nakabayashi-compact-bluetooth-mouse-06.jpg"
       },
       {
-        "brief": "**Nocs Portal AFN7** 是一款无屏运动相机，握把做了便于戴手套抓握的镂空造型，外形被评价为「形式追随功能且不好看」。在 GoPro 主导的品类里，用极端功能主义造型做差异化，值得配件与影像硬件团队参考。",
-        "url": "https://www.core77.com/posts/146329/Nocs-Strange-Looking-Portal-AFN7-Camera-is-Form-Follows-Function-and-Ugly",
-        "source": "Core77",
-        "score": 2,
+        "brief": "一款**用 iPhone 当灯头**的台灯概念，手机放上充电座即成为光源，意在减少用户顺手刷手机的冲动。把充电座与桌面照明结合，是充电配件向家居场景延伸的有趣方向。",
+        "url": "https://www.yankodesign.com/2026/12/11/this-desk-lamp-concept-uses-an-iphone-as-its-lamp-head/?utm_source=rss&utm_medium=rss&utm_campaign=this-desk-lamp-concept-uses-an-iphone-as-its-lamp-head",
+        "source": "Yanko Design",
+        "score": 3,
         "recurring": false,
         "tier": "新锐产品",
-        "image": "https://s3files.core77.com/blog/images/1865856_81_146329_huBZoC97H.jpg"
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-desk-lamp-concept-uses-an-iphone-as-its-lamp-head/out-of-reach-phone-charger-lamp-05.jpg"
       }
     ]
   },

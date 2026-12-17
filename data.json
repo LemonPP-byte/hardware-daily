@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-17",
+    "items": [
+      {
+        "brief": "**Apple Vision Pro 在多数美国门店已无法到店取货**，Bloomberg 称苹果可能正在收缩该产品线，并把注意力转向智能眼镜。3499 美元头显的退场节奏，直接影响空间计算配件的生态预期。",
+        "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Baseus PicoGo AR11** 是一款 45W 充电宝，**自带两根 USB-C 线**，黑色款在 Amazon 用码后降至 29.29 美元（优惠 50 美元），为历史最低价，促销至 12 月 31 日。自带线形态是充电宝差异化方向。",
+        "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Amazon Echo Show 16** 现已发货，售价 **499.99 美元**，把共享日历与任务、对话式 AI、智能家居控制和流媒体娱乐整合进一块智能屏，定位家庭 AI 组织中枢。",
+        "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+        "source": "TechCrunch",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Echo-Show-16-Device-Hero-1080x1080-1.png?w=1080"
+      },
+      {
+        "brief": "**Meta 开始在 Ray-Ban AI 智能眼镜上以 beta 形式推送 Muse**，用户可用唤醒词唤起，实现看到商品设降价提醒、查询行程下一步、把传单上的活动加入日历等场景。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Ultrahuman Ring Pro 推出《沙丘：第三部》联名特别版**，与 Legendary Pictures 合作，借电影首映做智能戒指的联名营销。智能戒指正从运动追踪器向可佩戴珠宝与 IP 联名方向延伸。",
+        "url": "https://www.gsmarena.com/ultrahuman_releases_dune_part_three_themed_special_edition_of_the_ultrahuman_ring_pro-news-75932.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ultrahuman-ring-pro-dune-3-special-edition/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "**Camp Snap 的 CS-8 Mini 迷你摄像机**让复古家庭录像重新变得有趣，TechCrunch 称其把「拍尴尬家庭视频」的乐趣带回来。便携影像硬件的「反手机化」情绪仍在延续。",
+        "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+        "source": "TechCrunch",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/CSMini_Studio-4-1.jpg?w=1200"
+      },
+      {
+        "brief": "**The Verge 实测多款 Switch 2 保护壳并选出最佳**，覆盖薄壳等类型。掌机配件是 3C 配件里需求稳定、复购与换壳意愿高的细分场景，值得关注形态与材质取舍。",
+        "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/huaweis-leaked-matebook-fold-s-has-two-keyboards-and-a-second-screen-on-the-outside/huawei_matebook_s_leak_1.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "items": [
-      {
-        "brief": "**KUXIU K4 Air** 是一款 25W MagSafe 三合一旅行充电器，机身**比 iPhone 还薄**，9to5Mac 上手称其解决了便携旅行充电器常见的妥协问题。对图拉斯充电品类是直接竞品参考。",
-        "url": "https://9to5mac.com/2026/11/15/hands-on-this-25w-magsafe-charger-is-thinner-than-an-iphone-kuxiu-k4-air-video/",
-        "source": "9to5Mac",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/IMG_6662-e1794695776576.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "The Verge 报道 **Apple 首款智能眼镜**进展，据 Bloomberg 的 Mark Gurman 称该产品无 AR 功能，将于明年 6 月 WWDC 发布，形态比 Meta 第二代 Ray-Ban 眼镜**略薄**。头部品牌入局 AI 眼镜将重塑配件生态。",
-        "url": "https://www.theverge.com/tech/1033968/apples-first-smart-glasses-are-coming-together",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0038.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "**AirPods Pro 3** 提前进入黑五价，降至 **179 美元**（原价 249 美元），为历史低价区间。苹果音频配件降价节奏会影响第三方耳机与充电配件的定价与促销策略。",
-        "url": "https://9to5mac.com/2026/11/15/airpods-pro-3-hit-black-friday-pricing-early-at-179-reg-249/",
-        "source": "9to5Mac",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/AirPods-Pro-3-deal-April-2026-01.webp?w=1600"
-      },
-      {
-        "brief": "Wired 报道卡内基梅隆学生做的 **OATs**：一组小型**电子墨水**小装置，能给绿植、滑板、哑铃赋予拟人性格，用 AI 宠物式互动督促用户养成习惯。低成本 E Ink + AI 陪伴是新兴硬件形态。",
-        "url": "https://www.wired.com/story/this-ai-tamagotchi-oats-turns-everyday-objects-into-needy-virtual-pets/",
-        "source": "Wired",
-        "score": 4,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://media.wired.com/photos/6af4802ffbe5af43ea5dee0a/191:100/w_1280,c_limit/Screenshot%202026-11-11%20at%2014.47.44.png"
-      },
-      {
-        "brief": "卫浴品牌 Kohler 通过衍生公司 Kohler Health 推出 **Dekoda**，一款夹在马桶圈上的**肠道健康追踪器**。把健康监测硬件塞进卫生间场景，是智能家居硬件的新切口。",
-        "url": "https://www.dezeen.com/2026/11/15/kohler-gut-health-tracker-dekoda/",
-        "source": "Dezeen",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://static-2026.dezeen.com/uploads/2026/11/kohler-health-dekoda-design_dezeen_2364_sq-1024x1024.jpg"
-      },
-      {
-        "brief": "GSMArena 上手 **Tilta Khronos Oppo Find X10 Pro Max 创作者套装**，硬壳箱内含模块化手机壳、挂绳、67mm 滤镜等配件。手机影像配件套装是 3C 配件的高客单价方向。",
-        "url": "https://www.gsmarena.com/tilta_khronos_oppo_find_x10_pro_max_creator_kit_handson-news-75476.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/khronos-find-x10-pro-max/new/-184x111/gsmarena_00.jpg"
-      },
-      {
-        "brief": "**Fanttik S1 Pro** 无线电动螺丝刀在黑五预热中降至 **39.99 美元**（省 40 美元），追平历史最低价。工具类 3C 配件在促销季的爆发力值得关注。",
-        "url": "https://www.theverge.com/gadgets/1033620/fantikk-s1-pro-electric-screwdriver-black-friday-2026-deal-sale",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Fanttik-S1-Pro-Cordless-Electric-Screwdriver-Lifestyle-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       }
     ]
   }

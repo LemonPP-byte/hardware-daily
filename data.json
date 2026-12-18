@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-18",
+    "items": [
+      {
+        "brief": "**OnePlus Turbo 7 Pro** 把主动散热风扇从机身移到随机附赠的保护壳上，搭载 Snapdragon 8 Gen 5 与三颗自研游戏芯片（P4 显示、G3 网络、T3 触控），风扇从上方吹冷风。**散热壳**这一配件形态对图拉斯散热器与手机壳品类是直接的产品思路启发。",
+        "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-turbo-7-pro-announced/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "**OnePlus Turbo 7** 在中国正式发布，标准版是 OnePlus 首款搭载 **10,000mAh 电池**的手机，Pro 版配 Snapdragon 8 Gen 5 与 200MP 主摄。手机端电池容量持续上探，会直接压缩磁吸充电宝的补电需求，是充电品类必须盯的变量。",
+        "url": "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-turbo-7-ofic/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "**Dreame** 宣布退出 CES 2027，此前其 PR 曾称已签下 CES 史上最大展位，如今伴随财务困境迹象取消参展。清洁电器头部玩家的收缩会改变智能家居硬件的竞争节奏与供应链预期，值得图拉斯关注。",
+        "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Even Realities G2** 智能眼镜获得新用途——在 007 相关项目中亮相。这款无屏显示取向的轻量智能眼镜从概念走向实际场景应用，是 AI 可穿戴里少见的「先有产品、后有故事」的路径，对智能眼镜配件生态有参考价值。",
+        "url": "https://www.yankodesign.com/2026/12/17/even-realities-g2-smart-glasses-have-a-new-job-helping-007/?utm_source=rss&utm_medium=rss&utm_campaign=even-realities-g2-smart-glasses-have-a-new-job-helping-007",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/even-realities-g2-smart-glasses-have-a-new-job-helping-007/even_realities_james_bond_1.jpeg"
+      },
+      {
+        "brief": "**Faraday Future** 宣布出售其电动车业务，全面转向 **Physical AI**。追了 12 年 EV 概念后换赛道，反映「具身智能/物理 AI」正在成为硬件公司的新叙事出口，对判断 AI 硬件资本与产品方向有信号意义。",
+        "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
+        "source": "Engadget",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg"
+      },
+      {
+        "brief": "**Hoto PixelDrive** 电动螺丝刀降至 **59.99 美元**（省 20 美元），追平历史最低价，Hoto 充电工具系列最高降 40%，促销持续到 12 月 24 日。充电式工具是充电品类向居家场景延伸的典型样本，价格带与设计语言都值得参考。",
+        "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "The Verge 实测多款 **Switch 2 手柄**并选出最佳，提到任天堂自家 89 美元的 Switch 2 Pro Controller 是唯一带 3.5mm 耳机孔的无线手柄。掌机外设是 3C 配件里需求稳定、复购高的细分，配件厂可从中找差异化切口。",
+        "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/660088/lomo72_camera_1.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-17",
-    "items": [
-      {
-        "brief": "**Samsung Intelligent Eyewear** 与 Gentle Monster 联名的 16 款设计在美韩开启预售仅数日即全部售罄，部分款式数小时内抢空，而 Warby Parker 系列仍有货。**395 美元**起售的智能眼镜出现明显供不应求，验证了时尚联名路线的消费吸引力。",
-        "url": "https://www.gsmarena.com/samsungs_gentle_monster_smart_glasses_preorders_are_already_sold_out-news-75496.php",
-        "source": "GSMArena",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-intelligent-eyewear-gentle-monster-sold-out/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**ESR 与 Craig & Karl 联名**推出「Pocket Full of Joy」iPhone 配件系列，用高辨识度插画图案让手机壳比壁纸更有性格。配件品牌靠艺术家联名做差异化，是 3C 配件提升溢价与话题度的典型打法。",
-        "url": "https://www.yankodesign.com/2026/11/16/esr-x-craig-karls-pocket-full-of-joy-accessories-give-your-iphone-more-personality-than-your-wallpaper/?utm_source=rss&utm_medium=rss&utm_campaign=esr-x-craig-karls-pocket-full-of-joy-accessories-give-your-iphone-more-personality-than-your-wallpaper",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/esr-x-craig-karls-pocket-full-of-joy-cases-give-your-iphone-more-personality-than-your-wallpaper/ESR_case-hero.jpg"
-      },
-      {
-        "brief": "**Casetify Bounce 行李箱**把手机壳的防摔思路放大到行李箱上，被形容为「给衣服穿的巨型手机壳」。手机壳品牌向出行配件延伸品类，是配件玩家寻找第二增长曲线的信号。",
-        "url": "https://www.yankodesign.com/2026/11/16/casetifys-bounce-suitcase-is-a-giant-phone-case-for-your-clothes/?utm_source=rss&utm_medium=rss&utm_campaign=casetifys-bounce-suitcase-is-a-giant-phone-case-for-your-clothes",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/draft-casetify/casetify_bounce_suitcase_1.jpg"
-      },
-      {
-        "brief": "机器人创业公司 **OKA 的 Mori** 是一款台灯造型的 AI 家用机器人，会迎接主人回家、随音乐跳舞、播放自然音效。把陪伴型 AI 硬件做成家居灯具形态，绕开「机器人」的怪异感，是 AI 陪伴设备的重要设计思路。",
-        "url": "https://www.dezeen.com/2026/11/10/okaq-mori-ai-home-robot-lamp/",
-        "source": "Dezeen",
-        "score": 4,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://static-2026.dezeen.com/uploads/2026/11/oka-mori-robot-lamp_dezeen_2364_sq-1-1024x1024.jpg"
-      },
-      {
-        "brief": "**TRMNL Frame** 是一块 31.5 英寸彩色电子墨水显示屏，在 HN 拿下 **342 分、240 条评论**的高热度。大尺寸彩色墨水屏从阅读器走向墙面信息终端，是低功耗智能家居硬件的新形态。",
-        "url": "https://trmnl.com/blog/introducing-frame",
-        "source": "Hacker News",
-        "score": 4,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/zzswly4kqlbg9cqf982toa8anyeg"
-      },
-      {
-        "brief": "**Teenage Engineering HS-07** 概念音箱采用 3 合 1 结构，主机可拆出两个独立发声模块，解决「一群人抢一个蓝牙音箱」的场景痛点。可拆分多模块音频是便携音箱的形态创新方向。",
-        "url": "https://www.yankodesign.com/2026/11/16/3-in-1-teenage-engineering-speaker-concept-comes-with-two-detachable-independent-speaker-modules/?utm_source=rss&utm_medium=rss&utm_campaign=3-in-1-teenage-engineering-speaker-concept-comes-with-two-detachable-independent-speaker-modules",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/659805/teenage_engineering_hs_07_1.jpg"
-      },
-      {
-        "brief": "**Huawei MateBook Fold S** 泄露图显示其采用双键盘设计，并在机身外侧增加第二块屏幕，合盖状态下也能快速查看通知。折叠笔记本用外屏解决「只为看一行字就开机」的痛点，是形态探索的新思路。",
-        "url": "https://www.yankodesign.com/2026/11/16/huaweis-leaked-matebook-fold-s-has-two-keyboards-and-a-second-screen-on-the-outside/?utm_source=rss&utm_medium=rss&utm_campaign=huaweis-leaked-matebook-fold-s-has-two-keyboards-and-a-second-screen-on-the-outside",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/huaweis-leaked-matebook-fold-s-has-two-keyboards-and-a-second-screen-on-the-outside/huawei_matebook_s_leak_1.jpg"
       }
     ]
   }

@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-19",
+    "items": [
+      {
+        "brief": "Engadget 评测 **Anker Soundcore Liberty 5 Pro / Pro Max**，主打清晰通话与实用的 AI 笔记功能，被评价为高价竞品的强力替代。Anker 在耳机上叠加 AI 功能，是 3C 配件头部玩家向 AI 交互延伸的典型样本。",
+        "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+        "source": "Engadget",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg"
+      },
+      {
+        "brief": "**HUAWEI WATCH Air** 评测：机身厚度仅 **6.9mm**，被形容为「薄到不打扰你」。智能手表普遍因传感器与电池而变厚，华为用极致轻薄重新定义佩戴舒适度，对图拉斯智能穿戴与配件规划有直接参考价值。",
+        "url": "https://www.yankodesign.com/2026/12/18/huawei-watch-air-review-at-6-9mm-it-is-too-thin-to-bother-you/?utm_source=rss&utm_medium=rss&utm_campaign=huawei-watch-air-review-at-6-9mm-it-is-too-thin-to-bother-you",
+        "source": "Yanko Design",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/huawei-watch-air-review-at-6-9mm-it-is-too-thin-to-bother-you/huawei-watch-air-review-hero.jpg"
+      },
+      {
+        "brief": "**iPhone Air 2、iPhone 18、18e** 三款机型的机模曝光，展示设计变化，苹果预计 2027 年初推出。新机型的厚度与形态变化会直接决定手机壳、支架、磁吸充电配件的规格走向，是配件厂商必须提前布局的信号。",
+        "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-air-2-18-18e-case-molds/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "The Verge 评测 **Snap Specs** AR 智能眼镜，结论是「一场灾难」——作者花数天也没搞懂这眼镜为何存在，只在玩飞镖 Lens 时看到一次未来。头部玩家 AR 眼镜的失败案例，对判断 AI 眼镜形态与用户真实需求极有价值。",
+        "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**LG 新款 45 英寸 OLED 游戏显示器**内置 AI 聊天机器人。显示器从纯显示设备向「带 AI 交互的终端」演进，是 AI 硬件在桌面场景落地的新尝试，值得关注其交互形态是否被消费者接受。",
+        "url": "https://www.yankodesign.com/2026/12/18/lgs-new-45-inch-oled-gaming-monitor-has-an-ai-chatbot-sitting-inside-it/?utm_source=rss&utm_medium=rss&utm_campaign=lgs-new-45-inch-oled-gaming-monitor-has-an-ai-chatbot-sitting-inside-it",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/lgs-new-45-inch-oled-gaming-monitor-has-an-ai-chatbot-sitting-inside-it/lg_ultragear_evo_gx9_ai_monitor_1.jpeg"
+      },
+      {
+        "brief": "itel 将手机壳的**气囊护角**概念直接做进手机本体，Atom 1 5G 号称「全球首款气囊护角手机」。把配件级防摔设计内化到机身，是对手机壳品类价值的直接挑战，配件厂商需关注这一趋势。",
+        "url": "https://www.gsmarena.com/itel_is_bringing_a_familiar_phone_case_feature_to_its_upcoming_atom_series-news-75977.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/itel-atom-1-5g-teaser/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "一款**桌面台灯概念**把手机「收进去」而非留在充电板上，试图减少通知干扰。把充电/收纳与桌面照明结合、主打「反手机干扰」场景，是充电配件与桌面硬件融合的新思路，值得图拉斯关注。",
+        "url": "https://www.yankodesign.com/2026/12/18/this-desk-lamp-concept-tucks-your-phone-away-instead-of-leaving-it-on-a-charging-pad/?utm_source=rss&utm_medium=rss&utm_campaign=this-desk-lamp-concept-tucks-your-phone-away-instead-of-leaving-it-on-a-charging-pad",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-desk-lamp-concept-tucks-your-phone-away-instead-of-leaving-it-on-a-charging-pad/stamp-lamp-phone-charger-concept-01.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.androidauthority.com/wp-content/uploads/2019/06/Bose-Soundlink-Micro.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "items": [
-      {
-        "brief": "**Huawei Watch Air** 泄露图显示其厚度仅 **6.9mm**，钛金属机身，被形容为让 Apple Watch 显得笨重。超薄智能穿戴是图拉斯关注的品类方向，华为在穿戴形态上的极致轻薄化会直接影响配件（表带、保护壳）的设计空间。",
-        "url": "https://www.yankodesign.com/2026/11/17/huaweis-watch-air-leak-shows-a-6-9mm-titanium-smartwatch-that-makes-the-apple-watch-look-chunky/?utm_source=rss&utm_medium=rss&utm_campaign=huaweis-watch-air-leak-shows-a-6-9mm-titanium-smartwatch-that-makes-the-apple-watch-look-chunky",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/660045/huawei_watch_air_1.jpeg"
-      },
-      {
-        "brief": "小米宣布 **Watch S5 41mm**、**Xiaomi Clip buds** 与 Smart Band 11 NFC 全球上市，跟随 Xiaomi 18 Pro 旗舰一同出海。耳机与穿戴配件是图拉斯 3C 配件生态的直接竞品与配套机会，小米的全球铺货节奏值得跟踪。",
-        "url": "https://www.gsmarena.com/xiaomi_watch_s5_41mm_xiaomi_clip_buds_and_xiaomi_smart_band_11_nfc_go_global-news-75491.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/xiaomi-watch-s5-41mm-clip-buds-band-11-nfc/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "Wired 评测 **Xreal Aura** 智能眼镜，称其屏幕效果惊艳、佩戴远比笨重 VR 头显舒适，但操控体验令人沮丧。AR 眼镜是头部品牌争夺的新形态，操控短板正是配件与交互方案的机会点。",
-        "url": "https://www.wired.com/review/xreal-aura/",
-        "source": "Wired",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://media.wired.com/photos/6afb7bb246a62b9dacb0b4a3/191:100/w_1280,c_limit/AURA_2_Edited.jpg"
-      },
-      {
-        "brief": "工程师 Nathaniel Nifong 的 **Stringman** 家用机器人采用四根电机缆绳悬吊式移动，类似体育场馆的 Skycam 系统，可独立收放实现精准定位。跳出轮式/腿式/飞行式的第四种家用机器人移动方案，是具身智能形态创新的有趣样本。",
-        "url": "https://www.core77.com/posts/145919/A-Domestic-Robot-with-Novel-Mobility-Its-Suspended-from-Cables",
-        "source": "Core77",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://s3files.core77.com/blog/images/1857253_81_145919_y2ayPKkIi.jpeg"
-      },
-      {
-        "brief": "卫浴品牌 Kohler 通过衍生公司 Kohler Health 推出 **Dekoda**，一款夹在马桶圈上的肠道健康追踪器。把健康监测做成极低门槛的日常硬件，是智能家居硬件寻找新场景的代表案例。",
-        "url": "https://www.dezeen.com/2026/11/15/kohler-gut-health-tracker-dekoda/",
-        "source": "Dezeen",
-        "score": 3,
-        "recurring": true,
-        "tier": "AI 硬件",
-        "image": "https://static-2026.dezeen.com/uploads/2026/11/kohler-health-dekoda-design_dezeen_2364_sq-1024x1024.jpg"
-      },
-      {
-        "brief": "Yanko Design 盘点 **5 款透明科技设计**，称其为 Gen Z 当下真正想拥有的产品，其中包括把 CD 做成展示品的 **ClearFrame CD Player**，透明机身让碟片成为视觉主角。透明材质是 3C 配件提升辨识度与购买欲的低成本设计杠杆。",
-        "url": "https://www.yankodesign.com/2026/11/17/5-transparent-tech-designs-gen-z-actually-wants-to-own-right-now/?utm_source=rss&utm_medium=rss&utm_campaign=5-transparent-tech-designs-gen-z-actually-wants-to-own-right-now",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/transparent-tech-designs-wed-put-on-a-gen-z-wish-list/5_transparent_tech_yanko_design_01.jpg"
-      },
-      {
-        "brief": "**Lomo72** 是一款售价 **79 美元** 的半格胶片相机，定位在柯达与宾得之间的空白价位。半格胶片让一卷胶卷拍出双倍张数，复古影像硬件的定价与形态策略对 3C 配件品牌做差异化周边有参考价值。",
-        "url": "https://www.yankodesign.com/2026/11/17/the-lomo72-is-a-79-half-frame-film-camera-for-people-stuck-between-a-kodak-and-a-pentax/?utm_source=rss&utm_medium=rss&utm_campaign=the-lomo72-is-a-79-half-frame-film-camera-for-people-stuck-between-a-kodak-and-a-pentax",
-        "source": "Yanko Design",
-        "score": 2,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/660088/lomo72_camera_1.jpg"
       }
     ]
   }

@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-20",
+    "items": [
+      {
+        "brief": "Anker 旗下 eufy 推出 **SmartTrack Card E40** 卡片式追踪器，接入苹果 Find My 网络，可塞进钱包追踪位置。头部充电配件品牌向「防丢配件」延伸，是 3C 配件品类里复购与生态绑定都很强的新方向。",
+        "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04573-2-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "华为 **FreeClip 2 S** 评测：延续 C 形桥夹耳式开放耳机形态，音质表现获好评，外观更「精致化」。夹耳式是开放式耳机里辨识度最高的形态，华为持续迭代会带动整个配件与音频品类跟进。",
+        "url": "https://www.yankodesign.com/2026/12/19/huawei-freeclip-2-s-review-great-open-ear-sound-glammed-up/?utm_source=rss&utm_medium=rss&utm_campaign=huawei-freeclip-2-s-review-great-open-ear-sound-glammed-up",
+        "source": "Yanko Design",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/huawei-freeclip-2-s-review-great-open-ear-sound-glammed-up/huawei-freeclip-2-s-review-01.jpg"
+      },
+      {
+        "brief": "Redmi Note 18 Pro Max 官方确认搭载 **10,080mAh 电池**，为 Redmi 史上最大容量，系列将于 12 月 22 日在国内发布。万毫安级电池下放到中端机，会直接推高用户对充电宝与快充配件的需求预期。",
+        "url": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-18-pro-max-battery/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "一款 **279 美元自清洁猫砂盆**，主打通过监测数据在猫出现异常时提前预警生病。把传感器与健康监测塞进宠物家电，是智能家居硬件里「数据即卖点」的典型样本，值得看其交互与订阅模式。",
+        "url": "https://www.yankodesign.com/2026/12/18/this-279-self-cleaning-litter-box-can-spot-a-sick-cat-before-you-can/?utm_source=rss&utm_medium=rss&utm_campaign=this-279-self-cleaning-litter-box-can-spot-a-sick-cat-before-you-can",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-279-self-cleaning-litter-box-can-spot-a-sick-cat-before-you-can/hanakuto_litter_tray_1.jpeg"
+      },
+      {
+        "brief": "Wired 作者用数月实测 **Strutt 智能轮椅**，从拒绝评测到因骨折被迫依赖，讲述智能轮椅如何改变无障碍出行。带传感器与辅助驾驶的移动硬件正在成形，是智能硬件里被低估的高价值品类。",
+        "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+        "source": "Wired",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://media.wired.com/photos/6b2409f65f734d952d8163f0/191:100/w_1280,c_limit/DSC_0751.jpg"
+      },
+      {
+        "brief": "**Xteink X4 Classic** 迷你阅读器售价 59 美元，TechCrunch 评测称其性价比高，但应用商店的存在让它并不真正「免打扰」。低价墨水屏小设备是 3C 配件里正在升温的细分形态。",
+        "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+        "source": "TechCrunch",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675"
+      },
+      {
+        "brief": "Dezeen 盘点 **2026 年十款最怪最野的数码小物**，包括能感知颜色的烤面包机、AI 牙刷、专注计时器等。这类「怪但记得住」的形态是配件品类做差异化与社交传播的灵感来源。",
+        "url": "https://www.dezeen.com/2026/12/15/weirdest-gadgets-2026-review/",
+        "source": "Dezeen",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://static-2026.dezeen.com/uploads/2026/09/eye-q-toaster-colour-sensor-sage-appliances_dezeen_2364_sq_2-411x411.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/sharps-aquos-sense11-signals-calls-and-notifications-with-its-screen-face-down/sharp-aquos-sense11-01.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "items": [
-      {
-        "brief": "**Insta360 首款无人机**泄露图曝光，定位口袋级、直接对标 DJI Neo。运动相机厂商反向切入无人机赛道，是 3C 影像配件品类的重要形态扩张，值得关注其定价与上市节奏。",
-        "url": "https://www.yankodesign.com/2026/11/18/leaked-insta360-drone-looks-like-a-pocket-sized-answer-to-the-dji-neo/?utm_source=rss&utm_medium=rss&utm_campaign=leaked-insta360-drone-looks-like-a-pocket-sized-answer-to-the-dji-neo",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/660432/insta360_drone_1.jpeg"
-      },
-      {
-        "brief": "**Lenovo Legion Go Beam** 泄露图流出，或成为联想重新杀回低价位段的掌机产品。此前 Legion Go 2 / Go S 价格高企，若 Beam 真能压低门槛，将影响便携游戏硬件与配件生态格局。",
-        "url": "https://www.theverge.com/games/1036819/the-leaked-lenovo-legion-go-beam-could-be-the-affordable-handheld-we-need",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Exclusive-image-of-the-unannounced-Lenovo-Legion-Go-Beam-gaming-handheld-in-white-with-lime-green-accents.jpg?quality=90&#038;strip=all&#038;crop=2.6,4.9777777777778,89.2,87.911111111111"
-      },
-      {
-        "brief": "**Sony 更新入门黑胶唱机**，加入自动播放、USB 连接与 aptX Adaptive 蓝牙。老牌音频厂把复古听音门槛继续压低，是便携音频与桌面硬件结合的可参考方向。",
-        "url": "https://techcrunch.com/2026/11/18/sonys-updated-turntable-is-an-easy-entry-into-the-world-of-vinyl/",
-        "source": "TechCrunch",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/11/PS-LX3BT_Sony.png?w=1200"
-      },
-      {
-        "brief": "**VIVIFoCAL S1 眼镜**用滑动镜片在办公时动态调节焦距，把「看屏幕/看笔记」的切换做成机械式对焦。是可穿戴硬件里少见的非电子化交互思路，形态新颖但需观察量产与定价。",
-        "url": "https://www.yankodesign.com/2026/11/18/vivifocal-s1-glasses-use-sliding-lenses-to-adjust-focus-as-you-work/?utm_source=rss&utm_medium=rss&utm_campaign=vivifocal-s1-glasses-use-sliding-lenses-to-adjust-focus-as-you-work",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/vivifocal-s1-glasses-use-sliding-lenses-to-adjust-focus-as-you-work/VIVIFoCAL-S1-Deposit-Reservation-hero.jpg"
-      },
-      {
-        "brief": "Engadget 评测 **Xreal Aura**，售价 **1099 美元**，认为硬件尚可但被 Google 半成品的 Android XR 拖累。AR 眼镜的硬件体验与系统生态脱节，是智能眼镜品类当前的核心痛点。",
-        "url": "https://www.engadget.com/2320945/xreal-aura-review/",
-        "source": "Engadget",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.engadget.com/img/gallery/xreal-aura-review-solid-ar-glasses-hampered-by-googles-half-baked-android-xr/l-intro-1795027922.jpg"
-      },
-      {
-        "brief": "**Xiaomi Smart Band 11 Unibody Edition** 上手，全球售价 **85 欧元**（NFC 陶瓷版 90 欧元），一体成型机身制作耗时约为普通版五倍。手环品类向「工艺溢价」升级，是配件品牌可借鉴的差异化路径。",
-        "url": "https://www.gsmarena.com/xiaomi_smart_band_11_unibody_edition_in_for_review-news-75523.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/xiaomi-smart-band-11-ifr/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**Bose SoundLink Micro（第二代）** 降至 **79 美元**，较原价省 50 美元、约 39% 折扣，为历史最低价。口袋级蓝牙音箱的价格下探，反映便携音频在促销季的竞争强度。",
-        "url": "https://www.androidauthority.com/bose-soundlink-micro-2nd-gen-amazon-deal-3736856/",
-        "source": "Android Authority",
-        "score": 2,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2019/06/Bose-Soundlink-Micro.jpg"
       }
     ]
   }

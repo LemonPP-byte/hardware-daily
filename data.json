@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-21",
+    "items": [
+      {
+        "brief": "**Belkin 皮革 iPhone Duo MagSafe 钱包**上手：因 iPhone Duo 机身更短，多数现有 MagSafe 配件不兼容，Belkin 等厂商已开始专为其做配件。这款钱包**自带支架、可放 4 张卡**，是配件厂商跟随新机形态快速卡位的典型样本。",
+        "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04470-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**Samsung Galaxy Studio 与 Galaxy Buds Active** 已通过蓝牙 SIG 认证，型号分别为 SM-U700 与 SM-R545，距上市更近一步。三星尚未公布任何规格与功能，但**音频新品线扩容**的信号明确，值得关注其形态与定位。",
+        "url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-buds-active-leak/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "**Motorola Razr Flex** 小折叠获美国上市日期与价格，规格与 **iPhone Duo 对比**图集同步曝光。小折叠形态持续下探，与苹果折叠机形成正面竞争，是折叠配件与保护壳品类的关键变量。",
+        "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200"
+      },
+      {
+        "brief": "**Mighty Camera Pro** 是一款带 **Lidar 与 SLAM** 的微型相机，面向无人机与机器人，HN 热度 207、64 条评论。把空间感知模组塞进极小体积，是具身智能与机器人视觉硬件的低成本入口，讨论度在候选池中最高。",
+        "url": "https://mightycamera.com/pro",
+        "source": "Hacker News",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://mightycamera.com/og/pro.png"
+      },
+      {
+        "brief": "**Rolling Square Await** 是一台**无屏幕数码相机**，主打颗粒感成像并自动完成冲印流程，Wired 称其让实体照片变得轻松。在 AI 修图泛滥的当下，反智能手机影像硬件正形成新的情绪消费点。",
+        "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+        "source": "Wired",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/191:100/w_1280,c_limit/DSC_0722.jpg"
+      },
+      {
+        "brief": "**AppleUnsold** 专门转售苹果门店里那些**你无法从苹果官网买到的产品**——支架、充电器与显示器等。这类「苹果官方周边」的二级流通渠道，直接反映消费者对官方配件的高溢价接受度，对配件品类定价有参考价值。",
+        "url": "https://www.engadget.com/2345214/apple-unsold-products/",
+        "source": "Engadget",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg"
+      },
+      {
+        "brief": "**SKIL 双头无刷翻转电钻**通过旋转头部在钻孔与拧螺丝间切换，无需换钻头；手柄后方按钮可调扭矩，机身带 LED 与磁性批头吸附条。工具类硬件的**形态创新**思路，对充电工具与配件设计有借鉴意义。",
+        "url": "https://www.core77.com/posts/145953/SKILs-Two-Headed-Drill-Quickly-Switches-Between-Drilling-and-Driving",
+        "source": "Core77",
+        "score": 2,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://s3files.core77.com/blog/images/1857591_81_145953_r5IDY70lJ.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/mangmi-air-x-pro.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "items": [
-      {
-        "brief": "Meta 的 **Muse Charm** AI 小屏设备据 The Information 报道定价 **300 美元**，并可能捆绑 Verizon 5G 免费数据。扎克伯格此前称目标「12 月假日季前出货」。这是大厂把 AI 助手做成独立随身硬件的关键一枪，直接决定 AI 可穿戴的定价锚点。",
-        "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-        "source": "The Verge",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "Nothing 的 **AI 设备**再被曝光，Swedish House Mafia 成员 Sebastian Ingrosso 放出新图，设备与 **Headphone (1) Pro** 同框可判断体积。Nothing 一向擅长用设计语言撬动话题，其首款 AI 硬件的形态值得配件厂提前预判交互与佩戴场景。",
-        "url": "https://www.gsmarena.com/nothing_ai_device_gets_teased_in_a_new_image-news-75540.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/nothing-ai-shm-tease/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "**Whoop** 成为 **F1 官方健康与健身可穿戴合作伙伴**，签下四年全球合约，其追踪器成为首个获 FIA 批准可在比赛中佩戴的消费级可穿戴，本周末拉斯维加斯大奖赛车手首次佩戴。可穿戴借顶级赛事背书破圈，是智能穿戴品类的强信号。",
-        "url": "https://www.gsmarena.com/whoop_becomes_formula_1s_official_wearable_will_put_drivers_heart_rate_on_tv-news-75543.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/whoop-f1-partnership/-184x111/gsmarena_002.jpg"
-      },
-      {
-        "brief": "**Bose Ultra Open Earbuds（第二代）** 耳夹式开放耳机在亚马逊降至 **249 美元**，为上市以来最低价，直降 50 美元。开放式耳夹是当前增长最快的音频形态之一，头部品牌价格下探会加速品类渗透，值得关注其对配件生态的带动。",
-        "url": "https://www.androidauthority.com/bose-ultra-open-earbuds-2nd-gen-deal-3737453/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305298275.jpg?w=594"
-      },
-      {
-        "brief": "Munbyn 推出一款造型可爱的 **AI 打印机**，能把孩子天马行空的想法变成贴纸打印出来，思路致敬 1998 年 Game Boy 的热敏打印机。把 AI 生成与实体热敏打印结合成儿童场景硬件，是 AI 硬件里少见的「有明确使用场景 + 家庭购买决策」方向。",
-        "url": "https://www.yankodesign.com/2026/11/19/munbyns-adorable-ai-printer-turns-your-kids-weirdest-ideas-into-quirky-stickers/?utm_source=rss&utm_medium=rss&utm_campaign=munbyns-adorable-ai-printer-turns-your-kids-weirdest-ideas-into-quirky-stickers",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/munbyns-adorable-ai-printer-turns-your-kids-weirdest-ideas-into-quirky-stickers/munbyn.jpg"
-      },
-      {
-        "brief": "一款**微型铝合金登山扣**，只需简单一拧就能翻转成桌面挂钩，把包挂到桌沿防止落地。极小体积 + 单一动作完成形态转换，是 3C 配件思路做通用小物的典型样本，对配件类产品的机构创新有参考价值。",
-        "url": "https://www.yankodesign.com/2026/11/19/this-tiny-aluminum-carabiner-flips-into-a-table-hook-with-one-simple-twist/?utm_source=rss&utm_medium=rss&utm_campaign=this-tiny-aluminum-carabiner-flips-into-a-table-hook-with-one-simple-twist",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/this-tiny-aluminum-carabiner-flips-into-a-table-hook-with-one-simple-twist/Kolabo-02.jpg"
-      },
-      {
-        "brief": "Sharp **AQUOS sense11** 把「手机屏幕朝下放」这个习惯动作做成功能：屏幕朝下时仍能通过机身提示来电与通知。把用户既有行为转化为交互卖点，是手机本体厂在配件化体验上的探索，对壳膜与支架场景有启发。",
-        "url": "https://www.yankodesign.com/2026/11/19/sharps-aquos-sense11-signals-calls-and-notifications-with-its-screen-face-down/?utm_source=rss&utm_medium=rss&utm_campaign=sharps-aquos-sense11-signals-calls-and-notifications-with-its-screen-face-down",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/sharps-aquos-sense11-signals-calls-and-notifications-with-its-screen-face-down/sharp-aquos-sense11-01.jpg"
       }
     ]
   }

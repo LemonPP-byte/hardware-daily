@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-23",
+    "items": [
+      {
+        "brief": "荣耀下一代旗舰被曝将支持**磁吸无线充电**，预计2027年2月底发布，成为继HMD、Google之后又一家跟进MagSafe类方案的安卓厂商。安卓阵营磁吸生态扩容，直接利好磁吸充电器与配件品类。",
+        "url": "https://www.gsmarena.com/honors_next_flagship_tipped_to_feature_magnetic_wireless_charging_support-news-76021.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-magnetic-wireless-charging-phone-leak/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "配件厂商已开始展示**Galaxy S27 系列保护壳**样机，从三防壳等款式提前勾勒出三星新旗舰的机身轮廓。对手机壳与配件厂商而言，这是提前锁定新机开模节奏的关键信号。",
+        "url": "https://www.androidauthority.com/samsung-galaxy-s27-rugged-case-mockups-3749441/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-6-hero.jpg"
+      },
+      {
+        "brief": "爆料称 **iPhone 18 将放弃 iPhone 17 的雕塑感后盖玻璃**，改用薄片玻璃方案，并与 iPhone 18e 共享相近工艺与6.3英寸屏幕。后盖形态变化会直接影响手机壳、磁吸配件与保护膜的设计方向。",
+        "url": "https://www.gsmarena.com/leak_says_the_iphone_18_will_ditch_the_sculpted_rear_glass_design-news-76016.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-18-rear-glass-design-leak/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "摩托罗拉 **Moto AI Pin** 泄露图曝光，提供两种配色，带自动镜头盖保护隐私，是一款可穿戴4K相机，预计在 CES 2027 前亮相。AI 可穿戴相机形态再添大厂玩家，值得关注其交互与佩戴方案。",
+        "url": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Moto-AI-Pin-Leak-Featured.jpg"
+      },
+      {
+        "brief": "亚马逊 **Echo Show 16** 已开售，售价 **499.99 美元**，把共享日历与任务、对话式 AI、智能家居控制与流媒体娱乐整合进一块智能屏，定位 AI 家庭组织中枢。智能家居硬件向「AI 家庭终端」演进的代表作。",
+        "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+        "source": "TechCrunch",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Echo-Show-16-Device-Hero-1080x1080-1.png?w=1080"
+      },
+      {
+        "brief": "一款 **Emergency Stop iPhone 保护壳**把工业急停按钮的工厂风造型做进手机壳，同时保留 **MagSafe** 磁吸功能。把工业设计语言与磁吸配件结合，是手机壳差异化与「造型即卖点」的新思路。",
+        "url": "https://www.yankodesign.com/2026/12/22/emergency-stop-iphone-case-has-factory-style-without-losing-magsafe/?utm_source=rss&utm_medium=rss&utm_campaign=emergency-stop-iphone-case-has-factory-style-without-losing-magsafe",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/emergency-stop-iphone-case-has-factory-style-without-losing-magsafe/wackas-00.jpg"
+      },
+      {
+        "brief": "有设计师把 DailyObjects 的**无线充电器改造成概念 TWS 耳机**，延续 Teenage Engineering 式「品牌被粉丝二次创作」的现象。充电器与耳机形态的跨界融合，为充电类产品的外观差异化提供灵感。",
+        "url": "https://www.yankodesign.com/2026/12/22/someone-turned-dailyobjects-wireless-charger-into-a-pair-of-concept-tws-earbuds/?utm_source=rss&utm_medium=rss&utm_campaign=someone-turned-dailyobjects-wireless-charger-into-a-pair-of-concept-tws-earbuds",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/someone-turned-dailyobjects-wireless-charger-into-a-pair-of-concept-tws-earbuds/daily_objects_pebble_1.jpeg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://media.wired.com/photos/69f5039cd2f33f723151e0ca/191:100/w_1280,c_limit/The-Best-Travel-Adapters.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "items": [
-      {
-        "brief": "荣耀被曝将推 **13,500mAh 超大电池**新机，X 系列中端机型预计春节前（2 月 6 日前）发布，此前 14,000-15,000mAh 电池已进入试产。手机电池容量军备竞赛直接冲击充电宝与快充配件的需求结构，是充电类产品经理必须盯紧的变量。",
-        "url": "https://www.gsmarena.com/honor_reportedly_has_a_13500_mah_phone_coming_and_the_power3_isnt_far_behind-news-75577.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/honor-13500-mah-battery-phone-rumor/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "Anker **Nano 13 合 1 扩展坞**黑五降价 33%、直降 50 美元至历史最低价，亮点是内置可弹出的便携旅行 Hub。Anker 把「桌面扩展坞 + 随身转接」二合一，是配件头部玩家对多设备场景的形态创新，值得拆解参考。",
-        "url": "https://www.androidauthority.com/anker-nano-13-in-1-docking-station-deal-3737772/",
-        "source": "Android Authority",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Anker-Nano-Laptop-Docking-Station-Press-Image.jpg"
-      },
-      {
-        "brief": "Anker 旗下 **Soundcore Liberty 5 Pro** 降至 129.99 美元（原价 169.99 美元），为上市以来最低价，被 The Verge 称为其最有野心的耳机。Anker 用「旗舰配置 + 激进定价」打穿中高端 TWS 市场，对配件品牌的定价与产品分层策略有直接参考价值。",
-        "url": "https://www.theverge.com/gadgets/1039160/anker-soundcore-liberty-5-pro-black-friday-2026-deal-sale",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268539_Soundcore_Liberty_5_Pro_JHiggins_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "**NC Band 2** 是一款无屏幕的睡眠/生理周期追踪手环，主打整夜佩戴不打扰、不点亮的极简形态。在智能手表堆功能的反方向上做减法，是「无屏可穿戴」这一细分形态的又一尝试，对智能穿戴品类有启发。",
-        "url": "https://www.yankodesign.com/2026/11/21/nc-band-2-tracks-your-cycle-overnight-without-a-screen/?utm_source=rss&utm_medium=rss&utm_campaign=nc-band-2-tracks-your-cycle-overnight-without-a-screen",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/nc-band-2-01.jpg"
-      },
-      {
-        "brief": "**BLASÉ 01** 是一款手工蓝牙音箱，触摸机身时织物网罩后会缓缓浮现两只细长的「眼睛」，用拟人化表情做交互反馈。把情绪化设计塞进便携音频，是音箱同质化市场里少见的记忆点打法，值得关注其传播潜力。",
-        "url": "https://www.yankodesign.com/2026/11/21/this-handmade-bluetooth-speaker-hides-a-deadpan-face-behind-its-grille/?utm_source=rss&utm_medium=rss&utm_campaign=this-handmade-bluetooth-speaker-hides-a-deadpan-face-behind-its-grille",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/this-handmade-bluetooth-speaker-hides-a-deadpan-face-behind-its-grille/blase-handmade-bluetooth-loudspeaker-03.jpg"
-      },
-      {
-        "brief": "EasySMX **X20 Pro 手柄**把充电口做进了 USB 无线接收器——手柄没电时直接插回收纳在设备上的接收器补电，省掉一根线。这是「配件自带充电通路」的巧思，对充电类产品做形态减法很有借鉴意义。",
-        "url": "https://www.yankodesign.com/2026/11/21/easysmxs-x20-pro-controller-charges-through-its-usb-receiver/?utm_source=rss&utm_medium=rss&utm_campaign=easysmxs-x20-pro-controller-charges-through-its-usb-receiver",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/easysmxs-x20-pro-controller-charges-through-its-usb-receiver/easysmx-x20-pro-game-controller-01.jpg"
-      },
-      {
-        "brief": "Wired 发布 **2026 最佳充电宝榜单**，基于实测 100+ 款产品选出，覆盖手机、笔记本、掌机等场景。作为充电类核心品类的横向评测基准，可用来对标竞品规格与卖点话术，判断当前市场的主流容量与形态分布。",
-        "url": "https://www.wired.com/gallery/best-portable-chargers-power-banks/",
-        "source": "Wired",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://media.wired.com/photos/6ac03e8a3c662ead2b64eb3c/191:100/w_1280,c_limit/Best%20Power%20Banks%20102026%20top%20art%20SOURCE%20Amazon.jpg"
       }
     ]
   }

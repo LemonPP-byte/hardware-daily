@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-24",
+    "items": [
+      {
+        "brief": "Realme 17 Ultra 将配备一款**非常特殊的保护壳**，机身背部已露出 pogo 触点，爆料称这些触点正是为配件供电/连接而设。品牌新口号「Own your game」暗示转向游戏化定位，**手机壳与机身触点联动**是配件厂商值得关注的新形态。",
+        "url": "https://www.gsmarena.com/realme_17_ultra_will_have_a_very_special_case-news-76041.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/realme-17-ultra-case/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "Nothing 在 Ear (note) 耳机的宣传视频中**暗示了后续新品**，包括一款**笔记本电脑和折叠屏手机**。Nothing 正从手机/耳机向更多品类扩张，其设计语言与生态走向会直接影响 3C 配件与充电品类的竞争格局。",
+        "url": "https://www.gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nothing-2027-products-laptop-foldable/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "9to5Mac 汇总称苹果明年将有 **22+ 款新品**，其中包含**两款全新的 Apple Home 智能家居设备**。对配件与充电厂商而言，这是提前判断新机形态、接口与生态配套需求的关键路线图。",
+        "url": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "Wired 作者把 **Meta 与 Google 的 AI 智能眼镜**同时戴上脸做正面对比，让两家大厂的 AI 代理在眼镜上同场竞技，结论「喜忧参半」。**AI 眼镜的交互体验分化**是判断这一品类能否起量的重要信号。",
+        "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+        "source": "Wired",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://media.wired.com/photos/6b258390de91bf915b236710/191:100/w_1280,c_limit/DSC_0787.jpg"
+      },
+      {
+        "brief": "AI 陪伴吊坠 **Friend 被重新设计为「更高级的体验」**，订阅价格飙至**每月 999 美元**（Engadget 同步报道称还附赠「免费」替换与升级）。AI 可穿戴的订阅定价天花板被再次刷新，也暴露了该品类的商业模式争议。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "Retroid Pocket Flip 3 是一款**翻盖式安卓掌机**，被形容为「安卓时代的 Nintendo DS」，用合盖的仪式感复刻掌机体验。**翻盖+双屏形态**在复古掌机圈有稳定拥趸，是便携硬件新形态的观察样本。",
+        "url": "https://www.yankodesign.com/2026/12/23/the-retroid-pocket-flip-3-is-a-nintendo-ds-for-the-android-era/?utm_source=rss&utm_medium=rss&utm_campaign=the-retroid-pocket-flip-3-is-a-nintendo-ds-for-the-android-era",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/666277/retroid_pocket_flip_3_1.jpg"
+      },
+      {
+        "brief": "FiiO 推出一款**桌面游戏 DAC**，外观被形容为「桌上的迷你录音室」，主打让 PC 玩家像重视显卡一样重视音频。**桌面音频配件**的形态创新与游戏场景结合，是 3C 配件可借鉴的差异化方向。",
+        "url": "https://www.yankodesign.com/2026/12/23/fiios-new-gaming-dac-looks-like-a-tiny-recording-studio-for-your-desk/?utm_source=rss&utm_medium=rss&utm_campaign=fiios-new-gaming-dac-looks-like-a-tiny-recording-studio-for-your-desk",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/666256/fiio_kg13_1.jpeg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://techcrunch.com/wp-content/uploads/2023/06/CMC_6693.jpg?w=563"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "items": [
-      {
-        "brief": "**UGREEN 25W MagSafe 磁吸充电宝**采用**液冷散热**方案，Qi2.2 协议 10000mAh 容量，黑五直降 40%。在磁吸充电宝同质化严重的当下，用液冷解决发热降功率这一真实痛点，是充电类产品差异化的重要信号。",
-        "url": "https://9to5mac.com/2026/11/22/ugreen-25w-magsafe-liquid-cooling-battery-black-friday/",
-        "source": "9to5Mac",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03213.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "柯达推出 **SlideTag**，一款钥匙扣大小的**电子墨水数码相框**，同时兼具蓝牙防丢器功能，支持 Find My 与 Google 生态。把「照片展示」和「物品追踪」两个高频场景塞进极小体积，是 3C 配件形态创新的好样本。",
-        "url": "https://www.theverge.com/tech/1038650/kodak-slidetag-keychain-photo-display-tracker-find-my-hub-google-apple-e-ink",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/kodak1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "**AirPods Pro 3** 黑五降至 **169.99 美元**，直降 80 美元，距历史最低仅差 1 美元。苹果旗舰 TWS 的价格下探会直接压缩第三方音频配件的定价空间，值得关注其对配件生态的连带影响。",
-        "url": "https://9to5mac.com/2026/11/22/airpods-pro-3-just-got-even-cheaper-now-169-80-off/",
-        "source": "9to5Mac",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/airpods-pro3-holiday.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "TechCrunch 盘点 **6 款 AI 办公硬件**，涵盖 AI 记事本与网络摄像头，聚焦如何升级居家办公桌面。可作为 AI 硬件在「桌面场景」落地的品类地图，观察哪些形态已具备真实购买理由。",
-        "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-        "source": "TechCrunch",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://techcrunch.com/wp-content/uploads/2023/08/GettyImages-1348850409.jpg?resize=1200,800"
-      },
-      {
-        "brief": "**Motorola Moto Tag 3** 已现身亚马逊英国站，配色为 Pantone Lucent White，距上一代仅隔不到一年。安卓阵营防丢器迭代加速，是配件类目里被低估的高频小件，值得关注其与 MagSafe 生态的兼容思路。",
-        "url": "https://www.gsmarena.com/motorola_moto_tag_3_features_design_amazon_listing-news-75585.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/motorola-tag-3-amazon-listing/-184x111/gsmarena_001.jpg"
-      },
-      {
-        "brief": "**Neewer 100W 环形补光灯**在照明之外还能同时为**最多 3 台手机充电**，把直播补光与多设备供电合二为一。创作者场景下的「一物多能」思路，对充电类产品的场景延展有直接参考价值。",
-        "url": "https://www.yankodesign.com/2026/11/21/neewers-100w-ring-light-can-light-your-face-as-well-as-charge-up-to-3-phones/?utm_source=rss&utm_medium=rss&utm_campaign=neewers-100w-ring-light-can-light-your-face-as-well-as-charge-up-to-3-phones",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/neewers-100w-ring-light-can-light-your-face-as-well-as-charge-up-to-3-phones/light-04.jpg"
-      },
-      {
-        "brief": "Wired 发布 **2026 最佳旅行转换插头**榜单，实测 20+ 款型号，覆盖多国插座与充电组合。旅行充电配件是图拉斯出海重点品类，这份实测榜单可作为竞品形态与用户偏好的直接参照。",
-        "url": "https://www.wired.com/gallery/best-travel-adapters/",
-        "source": "Wired",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://media.wired.com/photos/69f5039cd2f33f723151e0ca/191:100/w_1280,c_limit/The-Best-Travel-Adapters.jpg"
       }
     ]
   }

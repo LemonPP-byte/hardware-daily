@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-25",
+    "items": [
+      {
+        "brief": "荷兰法院裁定 **Meta 智能眼镜** 因缺乏对他人隐私的有效保护措施而违反 GDPR，命令其立即停止在荷兰销售并停止处理相关摄像头数据。HN 热度 692、1025 条评论，是 AI 眼镜品类迄今最严厉的监管打击，将直接影响 Apple Glasses 的摄像头策略与配件生态走向。",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "source": "Hacker News",
+        "score": 5,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": ""
+      },
+      {
+        "brief": "Wired 评测 **Pebble Index 01** 智能戒指：售价 **99 美元**，主打语音笔记转写，无订阅、无需充电，转写可靠性获好评，仅保修有限。这是「无屏、零维护」AI 可穿戴的新范式，对智能戒指与充电配件的形态设计有直接参考价值。",
+        "url": "https://www.wired.com/review/pebble-index-01/",
+        "source": "Wired",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://media.wired.com/photos/6b2a96d72a92a55da35eaacb/191:100/w_1280,c_limit/DSC_0808.jpg"
+      },
+      {
+        "brief": "**Nothing Phone (4c)** 官方确认将于 **12 月 28 日** 在印度发布，并放出设计预告。Nothing 以透明背板与灯效 Glyph 著称，其新机形态与配件生态（透明壳、磁吸配件）是 3C 配件厂商提前布局的风向标。",
+        "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nothing-phone-4c-launch-date-teaser/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "**Rabbit R1** 迎来 OS3「重生」更新，官方称其为「agentic operating system」，此前已在 macOS、Windows、Linux 上线。作为最早一批专用 AI 硬件，R1 的软件重做是观察「AI 终端靠软件续命」路径的关键样本。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Maven Pet** 把宠物项圈变成「Fitbit + 聊天机器人」，持续追踪犬只生命体征并用 AI 对话解读数据。宠物智能硬件正从定位追踪升级到健康监测，是智能穿戴向非人场景延伸的高潜力方向。",
+        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+        "source": "TechCrunch",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140"
+      },
+      {
+        "brief": "**Oppo A7 Ultra** 在中国正式发布，搭载 **12,000mAh** 电池，官方称可支撑最长 20 小时视频通话，电池通过 7 年认证，并拿下 29,820.58 米高空跌落吉尼斯纪录。超大电池手机正在成为新常态，直接牵动充电宝与快充配件的需求结构。",
+        "url": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-a7-ultra-ofic/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "Wired 评测 **EcoFlow Titan 5000 Plus**：静音、可扩展，并能智能判断何时补电，主打停电时保住关键电路供电。家庭储能正从户外电源向「停电保险」场景迁移，是充电品类向大功率家用延伸的重要参照。",
+        "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+        "source": "Wired",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/191:100/w_1280,c_limit/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://tmos.org.au/wp-content/uploads/2026/11/Dr-Le-with-a-sample-with-large-image-of-Australian-map-landscape_low-res-scaled.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "items": [
-      {
-        "brief": "三星详解 **Galaxy SmartTag3** 的寻物技术，新增 **Compass View** 借助蓝牙 6.0 Channel Sounding 显示标签的方向与距离，追踪器已于本月在美开售。防丢配件是3C生态高频入口，方向+距离的交互升级值得图拉斯关注。",
-        "url": "https://www.gsmarena.com/samsung_details_the_tech_behind_the_galaxy_smarttag3s_longer_finding_range-news-75596.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-smarttag3-finding-details/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "9to5Mac 推荐 iPhone Duo 用户的两件必备苹果配件：**Apple Pencil（USB-C）** 降至 49 美元（原 79 美元），**40W 动态电源适配器**（最高 60W）降至 29 美元（原 39 美元），均为历史低价。充电头价格锚点下移，对图拉斯充电类定价有参考意义。",
-        "url": "https://9to5mac.com/2026/11/23/these-are-my-two-must-have-iphone-duo-accessories/",
-        "source": "9to5Mac",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iphone-duo-apple-pencil.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**Apple Watch Series 12** 42mm GPS 版在亚马逊和沃尔玛降至 **299 美元**（直降 100 美元），创历史新低，黑五前提前放价。智能穿戴是图拉斯智能硬件与配件（表带、充电支架）的关联品类，值得跟踪其促销节奏。",
-        "url": "https://www.theverge.com/gadgets/1034512/apple-watch-series-12-black-friday-deal-sale",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268738_Apple_Watch_Series_12_AKrales_0280.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "柯达 **SlideTag** 是一款 **35 美元**的 AirTag 替代品，带电子墨水屏可显示照片，同时支持 iPhone 与 Android 两套查找网络。把防丢器与个性化显示结合，是3C小配件做出情绪价值与差异化的典型思路。",
-        "url": "https://9to5mac.com/2026/11/23/kodak-slidetag-e-ink-iphone-tracker-airtag/",
-        "source": "9to5Mac",
-        "score": 3,
-        "recurring": true,
-        "tier": "AI 硬件",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/kodak-slidetag-1.jpg?quality=82&#038;strip=all&#038;w=1200"
-      },
-      {
-        "brief": "TechCrunch 盘点 **6 款 AI 办公硬件**，从 AI 记事本到网络摄像头，聚焦如何升级居家办公桌面。可作为 AI 硬件在办公场景落地的形态参考，判断哪些交互能真正转化为购买欲。",
-        "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-        "source": "TechCrunch",
-        "score": 3,
-        "recurring": true,
-        "tier": "AI 硬件",
-        "image": "https://techcrunch.com/wp-content/uploads/2023/08/GettyImages-1348850409.jpg?resize=1200,800"
-      },
-      {
-        "brief": "Fancii 的 **Mica 便携化妆镜**在补妆间隙还能给手机补电，把镜子与充电合二为一。女性向随身配件里少见的「充电+美妆」组合，是3C配件切入细分人群场景的轻量创新样本。",
-        "url": "https://www.yankodesign.com/2026/11/23/fanciis-mica-compact-mirror-tops-up-your-phone-between-touch-ups/?utm_source=rss&utm_medium=rss&utm_campaign=fanciis-mica-compact-mirror-tops-up-your-phone-between-touch-ups",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/fanciis-mica-compact-mirror-tops-up-your-phone-between-touch-ups/mica-wireless-charging-led-compact-mirror-01.jpg"
-      },
-      {
-        "brief": "SanDisk **1TB Extreme Fit USB-C** 闪存盘降至 **六个月最低价**，较 249.99 美元常规价省 46 美元，主打插上不拔的常驻扩容形态。极小体积+大容量的便携存储是3C配件里稳定走量的品类，价格走势值得跟踪。",
-        "url": "https://www.androidauthority.com/sandisk-extreme-fit-1tb-deal-3738556/",
-        "source": "Android Authority",
-        "score": 2,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://techcrunch.com/wp-content/uploads/2023/06/CMC_6693.jpg?w=563"
       }
     ]
   }

@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-27",
+    "items": [
+      {
+        "brief": "9to5Mac 回顾被砍掉的 **Project Bongo** 固态按键项目，探讨 **iPhone 20 Pro** 是否会让无物理按键设计回归。若成真，将直接改变手机壳开孔与按键配件形态。",
+        "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "Wired 实测苹果首款折叠机 **iPhone Duo** 是否值得配 **Apple Pencil USB-C**（79 美元），结论是支持但不必买。折叠屏配件生态与手写笔需求值得配件厂商留意。",
+        "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+        "source": "Wired",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/191:100/w_1280,c_limit/1DSC_0778.jpg"
+      },
+      {
+        "brief": "GSMArena 年度盘点苹果 2026：首次进入折叠屏市场推出 **iPhone Duo**，发布 **MacBook Neo** 首款平价笔记本，CEO 由 John Ternus 接替 Tim Cook。影响配件与充电规划。",
+        "url": "https://www.gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/2026-winners-losers-apple/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "Rabbit R1 推送 **OS3「agentic operating system」** 大更新，官方称其为硬件「重生」。作为早期 AI 硬件代表，软件重做能否救活硬件形态值得观察。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "Maven Pet 把宠物项圈做成 **Fitbit + 聊天机器人**，持续追踪犬只生命体征并用 AI 对话解读数据。宠物智能硬件 + AI 陪伴的新场景，可参考其交互设计。",
+        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+        "source": "TechCrunch",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140"
+      },
+      {
+        "brief": "Yanko Design 盘点 **2027 年 5 款日常携带升级**，其中提到充电宝虽小但线缆悬垂仍难用。对充电类与 EDC 配件形态创新有直接参考价值。",
+        "url": "https://www.yankodesign.com/2026/12/25/5-best-everyday-carry-upgrades-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-everyday-carry-upgrades-for-2027",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/everyday-carry-upgrades-for-2027/5_best_everyday_carry_upgrades_yanko_design_hero.jpg"
+      },
+      {
+        "brief": "Core77 年度设计盘点中特别点名 **Aulumu M10 充电宝**，称其为「引人注目的中国工业设计」。充电配件靠设计语言出圈，对图拉斯产品美学有启发。",
+        "url": "https://www.core77.com/posts/146436/Eye-Catching-Product-Designs-Spotted-in-2026",
+        "source": "Core77",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://s3files.core77.com/blog/images/1841613_81_144716_LSwH0R0WV.png"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.engadget.com/img/gallery/casetifys-pokmon-30th-anniversary-collection-includes-a-pok-ball-case-for-your-airpods/l-intro-1795698753.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "items": [
-      {
-        "brief": "**Nothing Ear (note)** 把耳机充电盒做成 AI 会议记录器，主打「最佳入耳音质」，官方承诺 **12 月 8 日**公布更多细节。充电盒承载 AI 录音这一新形态，是 TWS 配件价值重估的信号，值得图拉斯关注耳机盒的二次功能化方向。",
-        "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/",
-        "source": "Engadget",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.engadget.com/img/gallery/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/l-intro-1795622251.jpg"
-      },
-      {
-        "brief": "Anker **MagGo 2-in-1 Qi2 充电支架**在亚马逊直降 35%、省 19 美元，可同时给 iPhone 和耳机充电，倾斜充电板专为 StandBy 模式设计。头部充电品牌在磁吸支架形态上的持续迭代与价格战，直接影响图拉斯同类产品的定价与卖点设计。",
-        "url": "https://www.androidauthority.com/anker-maggo-2-in-1-qi2-stand-deal-3739435/",
-        "source": "Android Authority",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": ""
-      },
-      {
-        "brief": "**三星 Galaxy S27 Ultra** 通过 CB 认证，确认支持 **60W 充电**（20V 档），延续 S26 Ultra 首次采用的 60W 方案。旗舰机充电功率站稳 60W，对第三方 GaN 充电头与车载快充的功率档位规划是明确的风向标。",
-        "url": "https://www.gsmarena.com/the_samsung_galaxy_s27_ultra_gets_certified_with_60w_charging-news-75631.php",
-        "source": "GSMArena",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-s27-ultra-60w-charging-certificate/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "一款智能戒指在睡眠追踪之外，清醒时还能充当 **AI 记录员**，把戒指从「戴在手指上的日记本」升级为随身输入设备。可穿戴形态叠加 AI 记录功能，是 AI 硬件里少见的极简载体，值得关注其交互与续航取舍。",
-        "url": "https://www.yankodesign.com/2026/11/25/this-smart-ring-tracks-your-sleep-and-becomes-your-ai-note-taker-when-youre-awake/?utm_source=rss&utm_medium=rss&utm_campaign=this-smart-ring-tracks-your-sleep-and-becomes-your-ai-note-taker-when-youre-awake",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/this-smart-ring-tracks-your-sleep-and-becomes-your-ai-note-taker-when-youre-awake/ring-01.jpg"
-      },
-      {
-        "brief": "Google Home 的 **Familiar Faces** 人脸识别功能下放到沃尔玛 **35 美元 Onn 户外摄像头**和 77 美元泛光灯摄像头，但需订阅 Google Home Premium。AI 能力向低价智能家居硬件渗透，说明软件订阅正在成为硬件的新利润层。",
-        "url": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
-        "source": "The Verge",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23451196/acastro_220510_STK123_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "配件厂 Thinborne 放出 **Galaxy S27 系列**四款机型（S27/S27+/S27 Pro/S27 Ultra）手机壳上手视频，等于提前泄露机身轮廓。对手机壳品类而言，这是提前锁定开模节奏与磁吸结构设计的关键情报。",
-        "url": "https://www.gsmarena.com/case_maker_leaks_galaxy_s27_series_cases_in_handson_video-news-75638.php",
-        "source": "GSMArena",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/galaxy-s27-series-thinborne-cases-leak/-184x111/gsmarena_00.jpg"
-      },
-      {
-        "brief": "一款**磁带造型蓝牙音箱**，把复古卡带外观做成可携带的音频配件，主打送礼与情绪价值场景。在便携音频同质化严重的当下，用形态叙事撬动购买欲，是配件类产品可借鉴的差异化思路。",
-        "url": "https://www.yankodesign.com/2026/11/25/a-cassette-shaped-bluetooth-speaker-worth-making-a-mixtape-for/?utm_source=rss&utm_medium=rss&utm_campaign=a-cassette-shaped-bluetooth-speaker-worth-making-a-mixtape-for",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/a-bluetooth-speaker-hidden-in-a-cassette-shaped-stocking-stuffer/cassette-speaker-01.jpg"
       }
     ]
   }

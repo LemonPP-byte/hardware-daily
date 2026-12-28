@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-28",
+    "items": [
+      {
+        "brief": "Belkin 推出两款**半固态电池充电宝**：10,000mAh USB-C 款与 5,000mAh MagSafe 款（15W Qi2），均采用铝合金机身，重量比预期轻得多。半固态电池首次进入消费级充电宝，是充电品类的重要技术节点，值得图拉斯重点关注。",
+        "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+        "source": "9to5Mac",
+        "score": 5,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "9to5Mac 盘点 **iPhone Duo 五款必备配件**：折叠形态下支架与 MagSafe 配件需重新设计，涉及 MagSafe 电池、钱包、保护套等。折叠屏配件是图拉斯手机壳与充电配件的新战场，直接对应产品规划方向。",
+        "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC04170.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "Apple 日本新年促销推出 **Native Union 达摩 AirTag 保护壳盲盒**，六款设计随机，售价 ¥3,800（约 23.5 美元），1 月 2 日开售。头部品牌用盲盒玩法卖配件，是 3C 配件营销形态的新样本。",
+        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600"
+      },
+      {
+        "brief": "The Verge 上手 **Yoto Mini 第四代儿童音乐播放器**，作者称其为孩子唯一且最爱的设备，随身携带于涂色、洗澡等场景。儿童智能音频硬件是智能硬件细分赛道，形态与使用场景值得参考。",
+        "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466"
+      },
+      {
+        "brief": "Yanko Design 报道一款**手持 3D 扫描仪**，宣称可替代多台专用扫描设备，面向已有实物需逆向建模的场景。便携 3D 扫描是新兴消费级硬件形态，与 3C 配件生态有潜在结合点。",
+        "url": "https://www.yankodesign.com/2026/12/26/this-handheld-3d-scanner-could-replace-several-specialized-scanners/?utm_source=rss&utm_medium=rss&utm_campaign=this-handheld-3d-scanner-could-replace-several-specialized-scanners",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-handheld-3d-scanner-could-replace-several-specialized-scanners/revopoint-miraco-2-01.jpg"
+      },
+      {
+        "brief": "Yanko Design 介绍 **Gorillaz 卡带蓝牙音箱**，在保留蓝牙的同时支持播放实体磁带，把复古卡带形态与现代无线连接结合。复古+蓝牙的音频硬件形态对便携音频品类有设计启发。",
+        "url": "https://www.yankodesign.com/2026/12/27/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/?utm_source=rss&utm_medium=rss&utm_campaign=gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth",
+        "source": "Yanko Design",
+        "score": 2,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-09.jpg"
+      },
+      {
+        "brief": "爆料称 **华为 nova 17 SE 电池将达 12,000mAh**，创品牌纪录；nova 17 系列 1 月 5 日在中国发布。超大电池成为中端机新卖点，将影响充电配件与快充生态的需求结构。",
+        "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-se-more-details/-184x111/gsmarena_000.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/sonys-abandoned-ps3-boomerang-controller-finally-reincarnates-as-a-working-reality-20-years-later/Sony-PlayStation-Boomerang-Gaming-Controller-1.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "items": [
-      {
-        "brief": "一款**黑胶唱机造型的 TUOZW 桌面扩展坞**概念设计，奶油色圆盘机身刻意不隐藏 USB 接口，把接口裸露做成造型语言。对图拉斯桌面充电/扩展坞产品线来说，是「把功能件做成装饰件」的形态参考。",
-        "url": "https://www.yankodesign.com/2026/11/26/a-turntable-style-dock-concept-refuses-to-hide-its-usb-ports/?utm_source=rss&utm_medium=rss&utm_campaign=a-turntable-style-dock-concept-refuses-to-hide-its-usb-ports",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/a-turntable-style-dock-concept-refuses-to-hide-its-usb-ports/tuozw-07.jpg"
-      },
-      {
-        "brief": "**AirPods Pro 3 补货后仍维持 149 美元**，直降 100 美元创历史新低，同页还跟踪 OLED iPad mini 与 2026 AirPods Max 2 的折扣。苹果旗舰 TWS 价格锚点下移，会直接挤压第三方音频与充电配件的定价空间。",
-        "url": "https://9to5mac.com/2026/11/26/airpods-pro-3-best-black-friday-price/",
-        "source": "9to5Mac",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/airpods-pro3-holiday.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "三星把 **Galaxy Watch 9 的健康功能下放到老款手表**，连 Galaxy Watch 4 用户也不落下。可穿戴头部玩家用软件延寿老设备，说明硬件换机周期被拉长，配件与表带类生意的窗口也随之变化。",
-        "url": "https://www.androidauthority.com/galaxy-watch-9-health-features-older-watches-3740608/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": ""
-      },
-      {
-        "brief": "**TP-Link 新款安防摄像头兼作视频电话**，把带屏通话终端做成给长辈用的厨房摆件，正面回应 Meta Portal 停摆后的空档。家用摄像头+双向视频的合体形态，是智能家居硬件里少见的场景创新。",
-        "url": "https://www.yankodesign.com/2026/11/26/tp-links-new-security-camera-doubles-as-a-video-phone-for-grandma/?utm_source=rss&utm_medium=rss&utm_campaign=tp-links-new-security-camera-doubles-as-a-video-phone-for-grandma",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/tapo_c825_camera_1.jpeg"
-      },
-      {
-        "brief": "**HMD 推出 113 美元新机**，唯一真正的卖点是**非英语 AI 助手**，延续诺基亚式厚电池、硬塑料、低价的路线。把 AI 语音能力压到百元价位段，是观察 AI 硬件下沉到新兴市场的一个样本。",
-        "url": "https://www.yankodesign.com/2026/11/26/hmds-new-113-phone-has-one-real-feature-a-non-english-ai-assistant/?utm_source=rss&utm_medium=rss&utm_campaign=hmds-new-113-phone-has-one-real-feature-a-non-english-ai-assistant",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/hmd_rise_1.jpg"
-      },
-      {
-        "brief": "一台**透明 CD 播放器定价 127 美元**，被作者称为对流媒体时代「不再拥有音乐」的中指，索尼曾共同发明 CD 却想埋葬这个品类。复古实体音频回潮，是便携音频配件做情绪价值叙事的现成模板。",
-        "url": "https://www.yankodesign.com/2026/11/26/this-see-through-cd-player-is-a-127-middle-finger-to-the-era-of-streaming-and-not-owning-music/?utm_source=rss&utm_medium=rss&utm_campaign=this-see-through-cd-player-is-a-127-middle-finger-to-the-era-of-streaming-and-not-owning-music",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/long_time_no_see_too_cd_player_1.jpeg"
-      },
-      {
-        "brief": "**Casetify 宝可梦 30 周年联名系列 12 月 1 日发售**，其中包含一款像素精灵球造型的 **AirPods 保护壳**。3C 配件靠 IP 联名拉高溢价与话题度的典型打法，对图拉斯手机壳/耳机壳的联名策略有直接参考价值。",
-        "url": "https://www.engadget.com/2329106/casetifys-pokmon-30th-anniversary-collection-includes-a-pok-ball-case-for-your-airpods/",
-        "source": "Engadget",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.engadget.com/img/gallery/casetifys-pokmon-30th-anniversary-collection-includes-a-pok-ball-case-for-your-airpods/l-intro-1795698753.jpg"
       }
     ]
   }

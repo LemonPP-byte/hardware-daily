@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-29",
+    "items": [
+      {
+        "brief": "Realme 17 Ultra 真机照曝光，最受关注的是**内置散热风扇的保护壳**，此前爆料称机身背部 pogo 触点正是为配件供电。手机壳从被动保护升级为主动散热+供电配件，直接对标图拉斯散热器与壳类产品线，是3C配件形态创新的重要信号。",
+        "url": "https://www.gsmarena.com/realme_17_ultra_shows_up_in_reallife_photos_with_its_cooling_fan_case-news-76080.php",
+        "source": "GSMArena",
+        "score": 5,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/realme-17-ultra-live-images/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "三星首款头戴式耳机 **Galaxy Studio** 与耳挂式 **Galaxy Buds Active** 清晰图泄露，本月已通过蓝牙 SIG 认证，Buds Active 此前在 One UI 9.5 beta 中现身并带高端功能。三星正式补齐音频产品线，将冲击索尼/Bose 并影响配件生态。",
+        "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-studio-galaxy-buds-active-renders-leak/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "The Verge 评测亚马逊 **Echo Show 16**，称其「更像平板而非智能屏」，可作家务中枢、智能家居控制面板并接入更对话化的 Alexa Plus，但尺寸与价格偏高。智能家居中控屏形态演进，对图拉斯智能硬件与桌面配件规划有参考价值。",
+        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "Elecrow 的 **ThinkNode M8** 是一款电子墨水屏智能手表，内置**离网 Mesh 无线电**，主打手机信号消失时的通信能力。可穿戴+去中心化通信的新组合，是智能穿戴品类里少见的差异化形态，值得关注其众筹与交付进展。",
+        "url": "https://www.yankodesign.com/2026/12/28/the-thinknode-m8-is-an-e-ink-smartwatch-with-its-own-off-grid-mesh-radio/?utm_source=rss&utm_medium=rss&utm_campaign=the-thinknode-m8-is-an-e-ink-smartwatch-with-its-own-off-grid-mesh-radio",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/draft-elecrow/thinknode_m8_watch_1.jpg"
+      },
+      {
+        "brief": "9to5Mac 实测 **HiWe MagSafe 钱包**，可放最多 8 张现金与 9 张卡，支持 Find My 且续航长，作者称已成为日常随身主力。MagSafe 钱包从薄卡包向「现金+多卡+定位」全能形态演进，是图拉斯 MagSafe 配件线的直接竞品参考。",
+        "url": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley_820857.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "AYANEO 的 **Pocket Play** 被称为 Xperia Play 的精神续作，采用**滑盖式实体按键**，下月开启 Kickstarter 众筹。掌机形态回归滑盖+实体操控，是便携游戏硬件的新锐尝试，对3C配件与掌机周边生态有启发。",
+        "url": "https://www.androidauthority.com/ayaneo-pocket-play-orders-3750311/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/06/Meta-image.jpg?w=562"
+      },
+      {
+        "brief": "Yanko Design 介绍一款**口袋照片打印机**，主打**无墨打印**并把照片拼成墙面艺术，解决手机照片「困在存储里」的问题。便携打印+无墨技术是3C配件里的高潜力细分，形态与耗材模式值得图拉斯关注。",
+        "url": "https://www.yankodesign.com/2026/12/28/pocket-photo-printer-creates-wall-art-in-pieces-without-ink/?utm_source=rss&utm_medium=rss&utm_campaign=pocket-photo-printer-creates-wall-art-in-pieces-without-ink",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/pocket-photo-printer-creates-wall-art-in-pieces-without-ink/godox-p300-01.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go/apeer-itx-pc-case-08.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "items": [
-      {
-        "brief": "**Density X3 PowerHub Nano** 用一块电池同时给两台 USB-C 笔记本供电，直击双机办公场景下「插座永远不够」的痛点。把多口大功率输出做成便携形态，是充电类产品从「充手机」向「充笔电」迁移的典型样本，值得图拉斯关注其功率与体积的平衡方案。",
-        "url": "https://www.yankodesign.com/2026/11/27/densitys-x3-powerhub-nano-charges-two-usb-c-laptops-from-one-battery/?utm_source=rss&utm_medium=rss&utm_campaign=densitys-x3-powerhub-nano-charges-two-usb-c-laptops-from-one-battery",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/densitys-x3-powerhub-nano-charges-two-usb-c-laptops-from-one-battery/density-powerhub-x3-nano-07.jpg"
-      },
-      {
-        "brief": "一款 **249 美元的 MagSafe 键盘**配宽触控板，把 iPhone Duo 折叠机变成可用笔记本。磁吸+键盘的配件组合是图拉斯手机支架/磁吸生态的直接延伸，展示了折叠屏配件的新想象空间。",
-        "url": "https://www.yankodesign.com/2026/11/27/this-249-magsafe-keyboard-with-wide-trackpad-turns-apples-iphone-duo-into-a-functional-laptop/?utm_source=rss&utm_medium=rss&utm_campaign=this-249-magsafe-keyboard-with-wide-trackpad-turns-apples-iphone-duo-into-a-functional-laptop",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/this-249-magsafe-keyboard-with-wide-trackpad-turns-apples-iphone-duo-into-a-functional-laptop/Noord-iPhone-Duo-Keyboard-Case-8.jpg"
-      },
-      {
-        "brief": "**Product(RED) HomePod mini 2** 疑似在零售店提前现身，早于传闻中的官宣。苹果智能音箱换代对智能家居生态有连带影响，也可能带动配件与充电周边需求。",
-        "url": "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/",
-        "source": "9to5Mac",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/product-red-render-homepod-mini.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**Meross MS605 存在传感器**把单个房间拆成三个感应分区，让 Apple Home 自动化能按人所在位置触发。智能家居硬件从「有人/无人」走向「人在哪」的精细化，是配件类可延伸的方向。",
-        "url": "https://9to5mac.com/2026/11/27/meross-ms605/",
-        "source": "9to5Mac",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Meross-Sensor.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "研究者做出把**手臂变成智能手表触控板**的方案，用小屏之外的皮肤区域解决手表输入难题。若落地，将改变智能穿戴的交互形态，对可穿戴配件设计有启发意义。",
-        "url": "https://www.core77.com/posts/146018/Researchers-Figure-Out-How-to-Turn-Your-Arm-Into-a-Smartwatch-Trackpad",
-        "source": "Core77",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://s3files.core77.com/blog/images/1858329_81_146018_olA_BCyWN.jpg"
-      },
-      {
-        "brief": "**FotorGear 209 美元复古相机**带回腰平取景器，配 13MP 索尼传感器。这家香港品牌此前靠 iPhone 夹式镜头起家，如今做独立相机，是「手机摄影配件」向「独立复古硬件」升级的样本，情绪价值与形态叙事兼具。",
-        "url": "https://www.yankodesign.com/2026/11/27/fotorgears-209-retro-camera-brings-back-the-waist-level-viewfinder-with-a-13mp-sony-sensor/?utm_source=rss&utm_medium=rss&utm_campaign=fotorgears-209-retro-camera-brings-back-the-waist-level-viewfinder-with-a-13mp-sony-sensor",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/662319/fotorgear_campix_1.jpg"
-      },
-      {
-        "brief": "索尼 2005 年废弃的 **PS3 回旋镖手柄**在 20 年后被做成可用的实体手柄。经典概念复活型产品在社区有天然话题度，说明「被砍掉的设计」本身可以成为卖点，对配件类形态创新有借鉴。",
-        "url": "https://www.yankodesign.com/2026/11/27/sonys-abandoned-ps3-boomerang-controller-finally-reincarnates-as-a-working-gamepad-20-years-later/?utm_source=rss&utm_medium=rss&utm_campaign=sonys-abandoned-ps3-boomerang-controller-finally-reincarnates-as-a-working-gamepad-20-years-later",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/sonys-abandoned-ps3-boomerang-controller-finally-reincarnates-as-a-working-reality-20-years-later/Sony-PlayStation-Boomerang-Gaming-Controller-1.jpg"
       }
     ]
   }

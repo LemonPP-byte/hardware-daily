@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-30",
+    "items": [
+      {
+        "brief": "9to5Mac 上手一款**带主动散热的 MagSafe 充电配件**，作者称自己频繁刷 beta 系统、以最高速率充电，手机常发烫，因此转向内置主动冷却的充电器。这是充电类中少见的「散热+磁吸」组合形态，值得图拉斯关注。",
+        "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
+        "source": "9to5Mac",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fernando-2.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "三星宣布 **Galaxy Buds4 Pro 与 Buds3 Pro 的助听器功能**在美国正式上线，此前已获 FDA 批准，同时推出听力测试与大声保护模式，功能位于设置中的 Hearing Health 菜单。耳机从音频配件向医疗健康硬件延伸，是品类边界变化的重要信号。",
+        "url": "https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-buds4-pro-buds3-pro-hearing-aid-live-us/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "Nothing CEO 裴宇公开表示**苹果才是宽折叠趋势的引领者**，并称竞争对手仓促推出产品，还提到苹果自身的供应链让其错失先机。头部新锐品牌对折叠形态格局的直接表态，对配件与支架类规划有参考价值。",
+        "url": "https://www.androidauthority.com/nothing-ceo-apple-iphone-duo-wide-foldable-copying-3750701/",
+        "source": "Android Authority",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": ""
+      },
+      {
+        "brief": "爆料人 Evan Blass 放出 **Samsung Galaxy Fit4 官方风格渲染图**，展示黑、银配白表带、绿三色，延续 Fit3 的高矩形屏与纤薄机身加侧键设计。智能穿戴新品节奏，对表带、保护类配件有连带机会。",
+        "url": "https://www.gsmarena.com/samsung_galaxy_fit4_officiallooking_renders_leak_in_all_three_colors-news-76099.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-fit4-official-images-leak/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "The Verge 评测 **SteelSeries Aeon Pro 手柄**，其按键布局略偏离传统，顶部可容纳一块屏幕。作为长期专注高端游戏音频的品牌时隔多年重返手柄市场，是游戏外设形态创新的一个观察样本。",
+        "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "Wooting 宣布 **100HE 全尺寸键盘**，是近六年前 Wooting Two HE 的继任者，计划 2027 年 Q3 上市，价格未公布。预告视频显示新机箱与数字键区上方的扁平媒体键，延续磁轴键盘路线。",
+        "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+        "source": "The Verge",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "施耐德电气将为 **Apple HomeView 推出新款壁挂支架**，9to5Mac 称其具备现有方案缺失的一项关键特性。智能家居显示终端的安装配件形态，对支架与智能硬件配件线有参考意义。",
+        "url": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall-mounted-model.jpg?quality=82&#038;strip=all&#038;w=1600"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/draft-space-saving-tech-solutions-gadgets-for-tiny-desks-small-offices/top_10_space_saving_tech_yanko_design_hero.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "items": [
-      {
-        "brief": "**Anker MagGo 2 Pro** 磁吸充电宝把主动散热塞进 10,000mAh 机身，支持 **25W MagSafe** 快充并带智能显示屏，黑五直降 22% 到 85.99 美元。Anker 自称市面上最快最凉的无线充电宝，直接对标图拉斯磁吸充电线的核心战场。",
-        "url": "https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday/",
-        "source": "9to5Mac",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/DSC04231-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**Nimble SharePower** 把 10,000mAh 充电宝做成可拆分结构，黑五期间降至 59.96 美元（省 20 美元）创历史低价，四色同享折扣。分体式设计让「一块电池两人用」成为卖点，是充电形态创新里少见的可交付产品。",
-        "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "**Anker Prime 300W** 充电宝（26,250mAh）带充电底座，黑五降至 229.99 美元创历史新低，比上次折扣再低 30 美元。大容量+高功率+底座回充的组合，代表充电宝向「桌面电源站」演进的头部方向。",
-        "url": "https://www.androidauthority.com/anker-prime-power-bank-26250mah-deal-3740572/",
-        "source": "Android Authority",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/anker-prime-power-bank-ifa.jpg"
-      },
-      {
-        "brief": "**XREAL AURA** 评测称其为目前能买到最好的 Android XR 系统，前提是你真的需要 Android XR。作为 AI/AR 眼镜的实体终端，它把显示与交互做进可穿戴形态，是 AI 硬件里少数已可购买的产品。",
-        "url": "https://www.androidauthority.com/xreal-aura-review-3739471/",
-        "source": "Android Authority",
-        "score": 4,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/14_XREAL_AURA_Wearing_Side_Profile-scaled.jpg"
-      },
-      {
-        "brief": "**comma.ai** 开放了一个可远程接入的直播，让用户在线操控机器人抛球，HN 热度 16 分、5 条评论。把具身智能/机器人做成可远程体验的实体交互终端，是 AI 硬件里少见的「可玩性」方向。",
-        "url": "https://balltoss.comma.ai/",
-        "source": "Hacker News",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/09/Screenshot-2026-09-23-at-7.58.47-AM.png?w=512"
-      },
-      {
-        "brief": "**Lepic Equip** 做了一款极小的 **MagSafe 支架**，让有线耳机不再拖着转接头晃荡。用磁吸把 3C 配件固定在手机背面，解决有线音频与充电口冲突的日常痛点，是配件形态微创新的典型样本。",
-        "url": "https://www.yankodesign.com/2026/11/28/wired-headphones-without-a-dangling-dongle-a-tiny-magsafe-mount/?utm_source=rss&utm_medium=rss&utm_campaign=wired-headphones-without-a-dangling-dongle-a-tiny-magsafe-mount",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/wired-headphones-without-a-dangling-dongle-a-tiny-magsafe-mount/dac-pocket-012.jpg"
-      },
-      {
-        "brief": "**Apeer2 ITX 机箱** 把整台 PC 塞进显示器支架原本占用的位置，让桌面空间不再被支架白白浪费。把机箱与支架合二为一的形态，对桌面 3C 配件的空间叙事有直接启发。",
-        "url": "https://www.yankodesign.com/2026/11/28/the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go/?utm_source=rss&utm_medium=rss&utm_campaign=the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go/apeer-itx-pc-case-08.jpg"
       }
     ]
   }

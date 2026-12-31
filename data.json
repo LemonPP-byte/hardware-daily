@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-31",
+    "items": [
+      {
+        "brief": "摩托罗拉首款宽折叠 **Razr Flex 27** 将于 1 月 6 日 CES 2027 发布，Evan Blass 泄露的官方壳与 Zagg 透明壳都显示 **Qi2 磁环位置异常偏低**，直接牵动折叠机 MagSafe 类配件的对位设计。",
+        "url": "https://www.gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-new-leaked-images/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "The Verge 上手 **SwitchBot Art Frame 2** 彩色电子墨水 AI 画框，作者称在明亮自然光下显示传统绘画效果最佳，并因此改变了对彩色 E Ink 的成见，是智能家居硬件的新形态。",
+        "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "TechCrunch 对比 **Oura Ring 5** 与 **RingConn Gen 3** 两款智能戒指，指出两者各有优势、差异决定谁更适合你，是节日后智能穿戴选购的实用参考。",
+        "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+        "source": "TechCrunch",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?resize=1200,900"
+      },
+      {
+        "brief": "Yanko Design 介绍一款 **iPod nano 造型的 AI 可穿戴设备 Iris**，主打帮你盯住并管理 AI agent，把复古随身听形态与 AI 助手交互结合，是 AI 硬件的新尝试。",
+        "url": "https://www.yankodesign.com/2026/12/30/this-ipod-nano-inspired-ai-wearable-wants-to-keep-your-ai-agents-in-check/?utm_source=rss&utm_medium=rss&utm_campaign=this-ipod-nano-inspired-ai-wearable-wants-to-keep-your-ai-agents-in-check",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/draft-aipod/adr_aipod_1.jpeg"
+      },
+      {
+        "brief": "Yanko Design 展示一款 **无线鼠标概念设计**，把滚轮做成微型机械展示窗，让日常被忽略的滚轮成为视觉焦点，是 3C 配件靠细节设计制造差异化的思路。",
+        "url": "https://www.yankodesign.com/2026/12/30/this-wireless-mouse-concept-turns-its-scroll-wheel-into-a-tiny-mechanical-showcase/?utm_source=rss&utm_medium=rss&utm_campaign=this-wireless-mouse-concept-turns-its-scroll-wheel-into-a-tiny-mechanical-showcase",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-wireless-mouse-concept-turns-its-scroll-wheel-into-a-tiny-mechanical-showcase/arbor-mouse-concept-02.jpg"
+      },
+      {
+        "brief": "Yanko Design 评测 **Dune Emerge 悬浮台灯**，用磁悬浮把科幻感带进桌面照明，是智能家居硬件里靠新形态激发购买欲的案例，对配件类产品的形态创新有参考价值。",
+        "url": "https://www.yankodesign.com/2026/12/30/dune-emerge-review-this-levitating-lamp-brings-sci-fi-to-life/?utm_source=rss&utm_medium=rss&utm_campaign=dune-emerge-review-this-levitating-lamp-brings-sci-fi-to-life",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/dune-emerge-review-this-levitating-lamp-brings-sci-fi-to-life/gravity-dune-emerge-levitating-lamp-review-02.jpg"
+      },
+      {
+        "brief": "Yanko Design 介绍一款 **隐藏式桌面理线收纳**，不用挪动家具就能让线缆随手可取，直击桌面充电线杂乱痛点，对充电类与 EDC 配件的场景设计有启发。",
+        "url": "https://www.yankodesign.com/2026/12/30/hidden-desk-storage-keeps-cables-handy-without-moving-furniture/?utm_source=rss&utm_medium=rss&utm_campaign=hidden-desk-storage-keeps-cables-handy-without-moving-furniture",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/hidden-desk-storage-keeps-cables-handy-without-moving-furniture/rear-tap-01.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.yankodesign.com/images/design_news/2026/11/90s-tech-gadgets-making-a-comeback-in-2026/5_best_90s_gadgets_yanko_design_hero.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "items": [
-      {
-        "brief": "**Anker MagGo 2 Pro** 磁吸充电宝黑五降至 **85.99 美元**（22% off），10,000mAh 容量、25W MagSafe 快充、主动散热加智能显示屏，官方称其为市面上最快最凉的无线充电宝。这是充电品类头部玩家在磁吸+散热方向的正面出牌，直接对标图拉斯的核心战场。",
-        "url": "https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday/",
-        "source": "9to5Mac",
-        "score": 5,
-        "recurring": true,
-        "tier": "每日头条",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/DSC04231-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "苹果旗下 **Beats 360** 头戴耳机迎来发布以来首次大降价，黑五周末 **249 美元**（原价 349 美元，省 100 美元）。作为苹果生态内可定制的高端音频新品，其定价策略与首降节奏对便携音频配件市场有直接参考价值。",
-        "url": "https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend/",
-        "source": "9to5Mac",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/DSC02567.jpg?quality=82&#038;strip=all&#038;w=1500"
-      },
-      {
-        "brief": "华为新款商务平板比 **iPad Air 更薄**，却塞进 **10,100mAh** 大电池，试图打破商务平板厚重无设计感的刻板印象。轻薄机身+大电池的组合对充电配件与保护类配件的形态设计有直接牵引作用。",
-        "url": "https://www.yankodesign.com/2026/11/29/huaweis-new-business-tablet-is-thinner-than-an-ipad-air-and-packs-a-10100mah-battery/?utm_source=rss&utm_medium=rss&utm_campaign=huaweis-new-business-tablet-is-thinner-than-an-ipad-air-and-packs-a-10100mah-battery",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/huawei_qingyun_c7_1.jpeg"
-      },
-      {
-        "brief": "中国创业公司 **VIVIFoCAL** 称做出 **自适应眼镜 S1**，用激光传感器测距、微型电机横向滑动内部镜片来切换远近焦距，理论上可取代渐进多焦镜。若量产落地，将是智能穿戴里少见的「非屏幕」硬件创新方向。",
-        "url": "https://www.core77.com/posts/146011/Adaptive-Eyeglasses-that-Automatically-Adjust-for-Close-or-Distant-Viewing",
-        "source": "Core77",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://s3files.core77.com/blog/images/1858253_81_146011_xcxkl0pro.jpg"
-      },
-      {
-        "brief": "**MetMo Sphere** 是一颗钢制小球，外观像迷你死星，拉开后变成可把玩的桌面解压物件，主打长时间视频会议时手里有事可做。这类「情绪价值+金属工艺」的桌面小配件在海外送礼场景有稳定需求，形态叙事值得借鉴。",
-        "url": "https://www.yankodesign.com/2026/11/28/metmos-steel-sphere-looks-like-a-tiny-death-star-until-you-pull-it-apart/?utm_source=rss&utm_medium=rss&utm_campaign=metmos-steel-sphere-looks-like-a-tiny-death-star-until-you-pull-it-apart",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/metmos-steel-sphere-looks-like-a-tiny-death-star-until-you-pull-it-apart/MetMo-Sphere-hero.jpg"
-      },
-      {
-        "brief": "**XGIMI Elfin Flip Plus** 书本大小的便携投影降至 **293 美元**（省 86 美元），带 Google TV、500 ISO 流明和可翻转支架。便携投影是桌面/差旅场景的充电与支架配件潜在入口，价格下探会带动周边配件需求。",
-        "url": "https://www.androidauthority.com/xgimi-elfin-flip-plus-deal-3740620/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/01/Woman-enjoying-XGIMI-Elfin-Flip-Plus.jpg"
-      },
-      {
-        "brief": "Yanko Design 盘点 **10 款小桌面省空间科技配件**，切入点很具体：硬质充电线把笔记本顶向前、插排霸占桌角。这类「桌面空间焦虑」正是磁吸支架、折叠充电器、理线配件的产品机会清单。",
-        "url": "https://www.yankodesign.com/2026/11/29/top-10-space-saving-tech-solutions-gadgets-for-tiny-desks-small-offices-2/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-space-saving-tech-solutions-gadgets-for-tiny-desks-small-offices-2",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/draft-space-saving-tech-solutions-gadgets-for-tiny-desks-small-offices/top_10_space_saving_tech_yanko_design_hero.jpg"
       }
     ]
   }

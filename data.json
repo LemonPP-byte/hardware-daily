@@ -1,5 +1,73 @@
 [
   {
+    "date": "2027-01-01",
+    "items": [
+      {
+        "brief": "摩托罗拉首款宽折叠 Razr Flex 27 的保护壳泄露，**机身过短导致 Qi2 磁吸配件难以适配**，引发配件生态讨论。折叠形态对无线充电与磁吸配件提出全新结构要求，直接关系到图拉斯 MagSafe 类产品的适配规划。",
+        "url": "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/",
+        "source": "Android Authority",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": ""
+      },
+      {
+        "brief": "三星 **Galaxy Buds Active 耳挂式耳机**、Galaxy Studio 头戴耳机与 Galaxy Watch Ultra2 高尔夫版 360 度渲染图全面泄露，Buds Active 为三星首款耳挂形态，配色为米色与黑色。三星在音频与穿戴配件上的形态扩张值得关注。",
+        "url": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
+        "source": "GSMArena",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-buds-active-galaxy-studio-all-angles/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "Wired 评测 **Sennheiser Momentum True Wireless 5**，称其音色成熟、功能实用且**电池可更换**，唯一遗憾是佩戴不够稳固。可换电池设计是 TWS 耳机延长寿命的新思路，对配件与续航方案有参考价值。",
+        "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
+        "source": "Wired",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://media.wired.com/photos/6b2b5d86b3c79f39b85df57b/191:100/w_1280,c_limit/Review--Sennheiser-Momentum-True-Wireless-5.jpg"
+      },
+      {
+        "brief": "Yanko Design 介绍一款**智能钻石戒指**，主打不发送消息也能传达「我想你」的情感互动，把智能戒指从健康监测转向情感连接场景。智能穿戴的新交互方向，对可穿戴品类有启发。",
+        "url": "https://www.yankodesign.com/2026/12/31/this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text/?utm_source=rss&utm_medium=rss&utm_campaign=this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text/ring.jpg"
+      },
+      {
+        "brief": "Yanko Design 报道一款 **iPhone 配件，为手机加装第二块屏幕**，专门用于提醒用户「休息一下」，把屏幕时间管理做成实体硬件。3C 配件切入数字健康场景的新形态，值得关注其交互设计。",
+        "url": "https://www.yankodesign.com/2026/12/31/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/?utm_source=rss&utm_medium=rss&utm_campaign=this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/vidaeko-vidasnap-05.jpg"
+      },
+      {
+        "brief": "荣耀在中国静默发布 **Play 90 Pro**，配备 **8,300mAh 电池**并支持 45W 有线快充，搭载骁龙 4 Gen 4 芯片，已在中国开售。大电池+快充组合持续下探中端机，对充电类配件需求有直接影响。",
+        "url": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-play-90-pro-ofic/-184x111/gsmarena_00.jpg"
+      },
+      {
+        "brief": "华为确认 **nova 17 SE 将搭载 12,100mAh 电池**，设计同步曝光，nova 17 系列将于 1 月 5 日在中国发布。超大电池成为国产手机新卖点，将改变用户对充电宝与快充配件的使用习惯。",
+        "url": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-se-design-battery/-184x111/gsmarena_00.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.androidauthority.com/wp-content/uploads/2026/07/UGREEN-Nexode-Air-65W-USB-C-Charger-Press-Image.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "items": [
-      {
-        "brief": "宜家推出 **Kulturell 蓝牙音箱**，弯曲镀铬雕塑造型，可立可躺，20 瓦功率还带**可调光**功能，设计上刻意做成「值得被注视」的摆件。宜家持续用非常规形态切入便携音频，对同质化严重的蓝牙音箱品类是形态叙事范本。",
-        "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ikea2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "Wired 报道宜家 **Kulturell 音箱定价 71 美元**，20 瓦、可翻转可调光，官方定位是「设计来被盯着看」。低价+强造型的组合，是成熟品牌用设计差异化打便携音频的典型案例。",
-        "url": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
-        "source": "Wired",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://media.wired.com/photos/6b0e7ffdfbde81b736b2e52c/191:100/w_1280,c_limit/KULTURELL_03.jpg"
-      },
-      {
-        "brief": "苹果在 **iOS 27.3 beta 3 / audioOS 27.3 beta 3** 中为 **HomePod mini 2** 正式启用 Siri AI，距设备上市仅一个多月。智能音箱的 AI 能力补齐，会直接影响智能家居硬件的交互竞争格局。",
-        "url": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/",
-        "source": "9to5Mac",
-        "score": 3,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-lineup-fi.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**XIR-O AI 现场录音器**被形容为「如果 Teenage Engineering 做 Dictaphone」，把 1880 年代机械速记员的定位用 AI 重新演绎。复古工业设计+AI 录音的实体载体，是 AI 硬件里少见的形态叙事方向。",
-        "url": "https://www.yankodesign.com/2026/11/30/if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder/?utm_source=rss&utm_medium=rss&utm_campaign=if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/xiro_ai_field_recorder_1.jpeg"
-      },
-      {
-        "brief": "**Oku** 把项链反戴在颈后，做成**姿态追踪器**，解决视频会议中不知不觉塌腰的问题。可穿戴形态从手腕/手指转向颈部，是智能穿戴细分场景的新切口。",
-        "url": "https://www.yankodesign.com/2026/12/01/oku-turns-a-backward-necklace-into-a-posture-tracker/?utm_source=rss&utm_medium=rss&utm_campaign=oku-turns-a-backward-necklace-into-a-posture-tracker",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/oku-turns-a-backward-necklace-into-a-posture-tracker/okusense-oku-posture-wearable-device-08.jpg"
-      },
-      {
-        "brief": "**GlowHint 折叠键盘**在键盘上给剪辑时间线单独配一块屏，解决小桌面上读卡器、预览、时间线互相抢位置的痛点。把「屏幕」塞进 3C 配件的思路，对扩展坞/支架类产品有直接借鉴价值。",
-        "url": "https://www.yankodesign.com/2026/11/30/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/?utm_source=rss&utm_medium=rss&utm_campaign=glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen",
-        "source": "Yanko Design",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/GlowHint.jpg"
-      },
-      {
-        "brief": "Yanko 盘点 **5 款 2026 年回归的 90 年代科技小物**，其中三星显示把卡带造型做成双 OLED 屏，卡带卷轴位置正好是屏幕。复古形态+现代器件的组合，是配件类产品激发情绪购买欲的成熟套路。",
-        "url": "https://www.yankodesign.com/2026/11/30/5-best-90s-tech-gadgets-making-a-comeback-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-90s-tech-gadgets-making-a-comeback-in-2026",
-        "source": "Yanko Design",
-        "score": 2,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/11/90s-tech-gadgets-making-a-comeback-in-2026/5_best_90s_gadgets_yanko_design_hero.jpg"
       }
     ]
   }

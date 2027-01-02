@@ -1,5 +1,73 @@
 [
   {
+    "date": "2027-01-02",
+    "items": [
+      {
+        "brief": "**Plaud AI 录音笔**遭黑客入侵，用户的录音、转写与 AI 摘要被访问，公司已正式披露。作为最畅销的独立 AI 录音硬件之一，这次安全事件直击 AI 硬件最敏感的隐私痛点，对图拉斯等做 AI 配件的品牌是重要警示。",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "每日头条",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Google Pixel 11 全系涨价**，最高涨 $350：1TB 版 Pixel 11 Pro 从 $1,449 涨到 $1,799，256GB Pro 从 $1,099 涨到 $1,199。旗舰手机集体涨价，会直接抬高配件与充电品类的定价空间和消费者心理预期。",
+        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "source": "The Verge",
+        "score": 4,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "brief": "**Aqara 新智能灯系列**共六款产品，主打把 Apple Home 的 Adaptive Lighting 自适应照明带到室内与户外。第三方灯具长期缺少该功能，这次补齐是智能家居硬件里少见的实用升级，值得关注生态联动方向。",
+        "url": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/",
+        "source": "9to5Mac",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Aqara-adaptive-lighting.jpg?quality=82&#038;strip=all&#038;w=1600"
+      },
+      {
+        "brief": "**Samsung Galaxy Buds On** 是三星首款夹耳式耳机，此前仅在韩国和美国以黑色上市，One UI 9.5 Beta 3 中挖出白、米色等新配色标识，欧洲上市在即。夹耳形态是开放式耳机的新战场，配色扩张意味着三星要放量。",
+        "url": "https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php",
+        "source": "GSMArena",
+        "score": 3,
+        "recurring": false,
+        "tier": "成熟品牌",
+        "image": "https://fdn.gsmarena.com/imgroot/news/27/01/samsung-galaxy-buds-on-more-colors/-184x111/gsmarena_000.jpg"
+      },
+      {
+        "brief": "Hacker News 热帖（**336 分、115 条评论**）曝光：亚马逊上售卖的一款**玩具手机**内置隐藏程序，会主动回连服务器并发送短信。这是消费级硬件供应链安全的典型案例，对做 3C 配件与智能硬件的品牌是供应链审查的警钟。",
+        "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+        "source": "Hacker News",
+        "score": 4,
+        "recurring": false,
+        "tier": "AI 硬件",
+        "image": "https://aaddrick.com/og/post/a-toy-phone-that-knows-how-to-phone-home.png"
+      },
+      {
+        "brief": "Yanko Design 提出**「可升级」消费科技**可能是下一波革命：作者把 TCL 电视刷上 CouchTV 去掉臃肿软件，电视硬件仍在服役。模块化、可升级思路对充电与配件品类的产品生命周期设计有直接启发。",
+        "url": "https://www.yankodesign.com/2027/01/01/the-next-big-revolution-in-consumer-tech-might-be-the-ability-to-upgrade-it/?utm_source=rss&utm_medium=rss&utm_campaign=the-next-big-revolution-in-consumer-tech-might-be-the-ability-to-upgrade-it",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/the-next-big-upgrade-in-consumer-tech-might-be-the-ability-to-upgrade-it/upgradable_products_1.jpg"
+      },
+      {
+        "brief": "Yanko Design 盘点 **5 款让小桌面显大的桌面配件**，针对小桌面上键盘、笔记本、水杯互相挤占的痛点。桌面收纳与支架是 3C 配件的高频场景，这类清单常能反映海外消费者对桌面形态的真实需求。",
+        "url": "https://www.yankodesign.com/2027/01/01/5-desk-accessories-that-make-a-small-desk-feel-bigger-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=5-desk-accessories-that-make-a-small-desk-feel-bigger-in-2027",
+        "source": "Yanko Design",
+        "score": 3,
+        "recurring": false,
+        "tier": "新锐产品",
+        "image": "https://www.yankodesign.com/images/design_news/2026/12/desk-accessories-that-make-a-small-desk-feel-bigger-in-2027/5_desk_accessories_yanko_design_hero.jpg"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "items": [
       {
@@ -1968,74 +2036,6 @@
         "recurring": false,
         "tier": "新锐产品",
         "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Baseus-BC2s-Clip-On-Earbuds-Featured.jpg"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "items": [
-      {
-        "brief": "Nothing 公布 **Ear (note)** 配套 Essential app 细节：耳机上的 Super Mic 可在 **5 米/16 英尺**内清晰收音，配合 AI 转录与说话人识别，并通过 MCP 连接器接入外部服务。耳机+软件组合成 AI 助手，是 TWS 从音频配件转向 AI 交互终端的明确信号。",
-        "url": "https://www.gsmarena.com/nothing_details_the_essential_app_for_the_ear_note_ai_transcription_and_an_mcp_connector-news-75716.php",
-        "source": "GSMArena",
-        "score": 5,
-        "recurring": false,
-        "tier": "每日头条",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nothing-essential-app-details/-184x111/gsmarena_000.jpg"
-      },
-      {
-        "brief": "9to5Mac 称苹果新推出的 **HomeView** 上市不到一个月已接近一机难求，缺货程度被拿来和 iPhone Duo 相比。苹果在智能家居硬件上出现爆款苗头，对智能家居配件与生态周边是重要风向。",
-        "url": "https://9to5mac.com/2026/12/01/the-homeview-already-looks-like-a-huge-surprise-hit-for-apple/",
-        "source": "9to5Mac",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/homeview-fernando-snoopy.jpg?quality=82&#038;strip=all&#038;w=1600"
-      },
-      {
-        "brief": "**Mercedes-Benz 与 Meta 达成战略合作**，目标是让 Meta 智能眼镜更好地与车机融合，初期聚焦戴镜驾驶者与搭载前排乘客屏、运行 MB.OS 的车型之间的音频交互。智能眼镜上车是穿戴硬件的新场景，值得关注其对车载配件形态的牵引。",
-        "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "成熟品牌",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/merc.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "**WHOOP MotionTrace** 为力量训练带来自动动作、次数与组数识别，用户不必再手动记录。可穿戴从「记录心率」走向「自动理解训练动作」，是智能穿戴细分能力升级的代表，对配件与算法生态有参考价值。",
-        "url": "https://www.androidauthority.com/whoop-motiontrace-automatic-strength-training-tracking-3741839/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/whoop-mg-fitbit-air-1-e1778774038450.jpg"
-      },
-      {
-        "brief": "**Insta360 Ace Pro 3** 运动相机在中国发布，延续 8K 传感器与 2.5 英寸翻转触屏，新增 **可换镜头、自动对焦与可变光圈**，兼顾视频与静态拍摄。运动相机向模块化、专业化升级，对便携影像配件生态有连带影响。",
-        "url": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
-        "source": "The Verge",
-        "score": 4,
-        "recurring": false,
-        "tier": "AI 硬件",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/acepro1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "brief": "Journey 的 **LOC8 URBAN** 把追踪卡直接做进 MagSafe 钱包，省掉额外占位的追踪卡槽。磁吸配件从充电、支架延伸到「钱包+防丢」组合，是 MagSafe 生态里少见的形态创新，与图拉斯磁吸品类高度相关。",
-        "url": "https://www.yankodesign.com/2026/12/01/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/?utm_source=rss&utm_medium=rss&utm_campaign=journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker",
-        "source": "Yanko Design",
-        "score": 4,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.yankodesign.com/images/design_news/2026/12/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/journey-loc8-urban-slim-wallet-05.jpg"
-      },
-      {
-        "brief": "**UGREEN Nexode Air 65W** 氮化镓充电器降价 **40%**，省 **16 美元**，主打口袋尺寸却能给笔记本、平板、手机补电。小体积高功率 GaN 仍是充电类最卷的战场，头部配件品牌的定价动作直接影响品类价格带。",
-        "url": "https://www.androidauthority.com/ugreen-nexode-air-65w-deal-3741772/",
-        "source": "Android Authority",
-        "score": 3,
-        "recurring": false,
-        "tier": "新锐产品",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/07/UGREEN-Nexode-Air-65W-USB-C-Charger-Press-Image.jpg"
       }
     ]
   }
